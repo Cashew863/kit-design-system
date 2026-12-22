@@ -69,7 +69,7 @@ function hugHorizontalStyle(v){
  return v.layoutSizingHorizontal==='HUG'?asStyle(v,{layout:true})+';width:max-content;min-height:'+px(v.height):rootStyle(v);
 }
 // Presentation-only accessibility adjustments; original Figma data remains intact.
-const buttonPalette={ink:'#0B0C10',white:'#FFFFFF',grey400:'#9A9DAC',grey500:'#71748A',grey600:'#545768',grey800:'#22242E',pink300:'#FF8AC3',pink400:'#FF4FA5',pink500:'#FF0E83'};
+const buttonPalette={ink:'#0B0C10',white:'#FFFFFF',grey400:'#9A9DAC',grey500:'#71748A',grey600:'#545768',grey800:'#22242E',pink500:'#FF0E83'};
 function buttonContrast(fg,bg){
  const lum=s=>{if(!/^#[0-9a-f]{6}$/i.test(s||''))return NaN;return s.slice(1).match(/../g).map(x=>parseInt(x,16)/255).map(t=>t<=.04045?t/12.92:((t+.055)/1.055)**2.4).reduce((n,x,i)=>n+x*[.2126,.7152,.0722][i],0)};
  const a=lum(fg),b=lum(bg);return Number.isFinite(a)&&Number.isFinite(b)?(Math.max(a,b)+.05)/(Math.min(a,b)+.05):0;
@@ -81,8 +81,13 @@ function buttonPresentation(set,v){
  original.icon=paint(descendant(v,iconNode,'VECTOR')?.fills);
  const p={...original};
  const target=disabled?3:4.5;
- if(dark&&style==='Link'&&!disabled)p.label=state==='active'?buttonPalette.pink500:state==='hover'?buttonPalette.pink400:buttonPalette.pink300;
- if(buttonContrast(p.label,p.background)<target){
+ // Visual identity override requested by the authors: strong white label/icon
+ // on all active filled Accent/Primary states, even where the original bright
+ // background does not reach the previous 4.5:1 readability target.
+ const whiteIdentity=!disabled&&['Accent','Primary'].includes(style);
+ if(whiteIdentity)p.label=buttonPalette.white;
+ if(dark&&style==='Link'&&!disabled)p.label=buttonPalette.pink500;
+ if(!whiteIdentity&&buttonContrast(p.label,p.background)<target){
   const candidates=disabled?(dark?[buttonPalette.grey400,buttonPalette.white]:[buttonPalette.grey500,buttonPalette.grey600]):[buttonPalette.ink,buttonPalette.white];
   p.label=candidates.find(c=>buttonContrast(c,p.background)>=target)||candidates.sort((a,b)=>buttonContrast(b,p.background)-buttonContrast(a,p.background))[0];
  }
@@ -95,6 +100,7 @@ function buttonPresentation(set,v){
   const candidates=disabled?(dark?[buttonPalette.grey400,buttonPalette.white]:[buttonPalette.grey500,buttonPalette.grey600]):[buttonPalette.ink,buttonPalette.white];
   p.counterText=candidates.find(c=>buttonContrast(c,p.counterBg)>=target)||candidates.sort((a,b)=>buttonContrast(b,p.counterBg)-buttonContrast(a,p.counterBg))[0];
  }
+ p.identityContrastException=whiteIdentity&&buttonContrast(p.label,p.background)<4.5;
  p.changed=p.label!==original.label||p.counterBg!==original.counterBg||p.counterText!==original.counterText||(v.properties.Icons!=='none'&&!!original.icon&&p.icon!==original.icon);
  return p;
 }
@@ -121,7 +127,7 @@ function preview(id,set,v,p){
   const colors=buttonPresentation(set,v);
   let leading=v.properties.Icons==='left'?icon('Home',v,'Home','⌂',colors.icon):'',trailing=v.properties.Icons==='right'?icon('Arrow_right',v,'Arrow_right','→',colors.icon):'',label=innerText(v,'Label',getValue(p,'Label','Button'),'fg-button-label',colors.label);
   let counter=find(v,'Counter','FRAME'),count=getValue(p,'Counter',true)&&counter?'<span class="fg-counter"'+attribStyle(hugHorizontalStyle(counter)+';background-color:'+colors.counterBg)+'>'+innerText(v,'Value',getValue(p,'Counter value','12'),'fg-counter-value',colors.counterText)+'</span>':'';
-  result='<button type="button" class="fg-button fg-action-button" data-live="button" data-contrast-adjusted="'+String(colors.changed)+'"'+attribStyle(hugHorizontalStyle(v))+disabled+'>'+leading+label+count+trailing+'</button>'
+  result='<button type="button" class="fg-button fg-action-button" data-live="button" data-contrast-adjusted="'+String(colors.changed)+'" data-design-contrast-exception="'+String(colors.identityContrastException)+'"'+attribStyle(hugHorizontalStyle(v))+disabled+'>'+leading+label+count+trailing+'</button>'
  }else if(id==='chips'){
   let toggle=set.name==='chip / toggle';result='<button type="button" class="fg-button" data-live="'+(toggle?'chip':'remove')+'"'+(toggle?' aria-pressed="'+(v.properties.Selected==='true')+'"':'')+attribStyle(style)+disabled+'>'+innerText(v,'Label',getValue(p,'Label','Чипс'))+(toggle?'':icon('Close_round',v,'Close_round','×'))+'</button>';
  }else if(id==='badges'){
@@ -193,7 +199,7 @@ function contrastWarn(v,id,set){
  if(!fg||!bg||bg.opacity!==1||fg.opacity!==1)return '';
  const lum=c=>[c.r,c.g,c.b].map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4).reduce((sum,x,i)=>sum+x*[.2126,.7152,.0722][i],0);
  let values=[lum(bg.color),lum(fg.color)].sort((a,b)=>a-b),ratio=(values[1]+.05)/(values[0]+.05);
- return ratio<4.5?'<div class="fg-contrast-warning" role="note">Контраст исходных заливки и текста Figma: '+ratio.toFixed(2)+':1. '+(id==='button'&&buttonPresentation(set,v).changed?'В веб-примере контраст скорректирован; исходный макет не изменён.':'Для обычного текста ориентир 4.5:1. Исходные цвета сохранены.')+'</div>':'';
+ return ratio<4.5?'<div class="fg-contrast-warning" role="note">Контраст исходных заливки и текста Figma: '+ratio.toFixed(2)+':1. '+(id==='button'&&buttonPresentation(set,v).identityContrastException?'<p class="fg-small-note">Белый текст и иконка сохранены по визуальному решению авторов: измеренный контраст '+buttonContrast(buttonPresentation(set,v).label,buttonPresentation(set,v).background).toFixed(2)+':1. Для повышенной читаемости нужен более тёмный фон кнопки.</p>':'')+(id==='button'&&buttonPresentation(set,v).changed?'В веб-примере предусмотрена адаптация цветов; исходный макет не изменён.':'Для обычного текста ориентир 4.5:1. Исходные цвета сохранены.')+'</div>':'';
 }
 function mount(id,{copy}={}){
  const $=x=>document.getElementById(x),group=DATA.groups[id];
@@ -217,7 +223,7 @@ function mount(id,{copy}={}){
   const ordered=variantKeys(set).sort((a,b)=>{let x=fieldOrder.indexOf(a),y=fieldOrder.indexOf(b);return (x<0?99:x)-(y<0?99:y)});
   $('demo-settings').innerHTML='<label class="setting fg-select-theme"><span>Тема примера</span><select id="figma-theme"'+(allThemes.length===1?' disabled':'')+'>'+allThemes.map(t=>'<option value="'+t+'"'+(t===sourceTheme?' selected':'')+'>'+themeName(t)+'</option>').join('')+'</select></label>'+(themeInfo?'<p class="fg-small-note">'+themeInfo+'</p>':'')+'<label class="setting fg-set-select"'+(sourceSets.length===1?' hidden':'')+'><span>Компонент</span><select id="figma-set">'+sourceSets.map(s=>'<option value="'+esc(s.id)+'"'+(s.id===set.id?' selected':'')+'>'+esc(s.name)+'</option>').join('')+'</select></label>'+ordered.map(k=>variantControl(set,v,k)).join('')+extra;
   const selectedInfo='ID '+v.id+' · '+(Object.entries(v.properties).map(([k,v])=>k+'='+v).join(' · ')||'Standalone');
-  $('fg-detail').innerHTML='<details class="fg-details" data-detail="matrix"'+(detailsOpen.matrix?' open':'')+'><summary>Все варианты <span>'+(set.kind==='set'?set.variants.length:'1 компонент')+'</span></summary>'+matrix(set,v)+'</details><details class="fg-details" data-detail="data"'+(detailsOpen.data?' open':'')+'><summary>Данные Figma / код</summary><div class="fg-data-content"><p class="fg-small-note">Размеры, свойства и доступные цвета слоёв взяты из Figma. Интерактивность и адаптивная вёрстка — веб-адаптация; не пиксельная копия. Слои выгружены глубиной до 2 / 40 узлов. Иконки — SVG при найденном соответствии, иначе условные знаки.</p><div class="fg-code-row"><code id="code-example">'+esc(selectedInfo)+'</code><button type="button" class="copy-code" id="copy-code">Копировать</button></div><div class="fg-metrics"><div><small>Figma</small><a href="'+figmaLink(v.id)+'" target="_blank" rel="noopener noreferrer">'+esc(v.id)+' ↗</a></div><div><small>Размер</small><b>'+dimensions(v)+'</b></div><div><small>Радиус</small><b>'+num(v.cornerRadius)+' px</b></div><div><small>Отступы (В П Н Л)</small><b>'+['paddingTop','paddingRight','paddingBottom','paddingLeft'].map(k=>num(v[k])).join(' / ')+'</b></div><div><small>Gap</small><b>'+num(v.itemSpacing)+' px</b></div><div><small>Слои экспорта</small><b>'+esc(v.layerStatus)+'</b></div></div>'+(id==='button'&&buttonPresentation(set,v).changed?'<p class="fg-small-note">Веб-пример: контраст текста, иконки и счётчика скорректирован. Ниже приведены неизменённые исходные параметры Figma.</p>':'')+contrastWarn(v,id,set)+'<h3>Свойства Figma</h3>'+propertyTable(set)+'<h3>Доступные цвета и размеры слоёв</h3>'+layerTable(v)+'<h3>Исходные компоненты</h3>'+sourceTable(group)+'</div></details>';
+  $('fg-detail').innerHTML='<details class="fg-details" data-detail="matrix"'+(detailsOpen.matrix?' open':'')+'><summary>Все варианты <span>'+(set.kind==='set'?set.variants.length:'1 компонент')+'</span></summary>'+matrix(set,v)+'</details><details class="fg-details" data-detail="data"'+(detailsOpen.data?' open':'')+'><summary>Данные Figma / код</summary><div class="fg-data-content"><p class="fg-small-note">Размеры, свойства и доступные цвета слоёв взяты из Figma. Интерактивность и адаптивная вёрстка — веб-адаптация; не пиксельная копия. Слои выгружены глубиной до 2 / 40 узлов. Иконки — SVG при найденном соответствии, иначе условные знаки.</p><div class="fg-code-row"><code id="code-example">'+esc(selectedInfo)+'</code><button type="button" class="copy-code" id="copy-code">Копировать</button></div><div class="fg-metrics"><div><small>Figma</small><a href="'+figmaLink(v.id)+'" target="_blank" rel="noopener noreferrer">'+esc(v.id)+' ↗</a></div><div><small>Размер</small><b>'+dimensions(v)+'</b></div><div><small>Радиус</small><b>'+num(v.cornerRadius)+' px</b></div><div><small>Отступы (В П Н Л)</small><b>'+['paddingTop','paddingRight','paddingBottom','paddingLeft'].map(k=>num(v[k])).join(' / ')+'</b></div><div><small>Gap</small><b>'+num(v.itemSpacing)+' px</b></div><div><small>Слои экспорта</small><b>'+esc(v.layerStatus)+'</b></div></div>'+(id==='button'&&buttonPresentation(set,v).changed?'<p class="fg-small-note">Веб-пример: цвета текста, иконки и счётчика адаптированы. Ниже приведены неизменённые исходные параметры Figma.</p>':'')+contrastWarn(v,id,set)+'<h3>Свойства Figma</h3>'+propertyTable(set)+'<h3>Доступные цвета и размеры слоёв</h3>'+layerTable(v)+'<h3>Исходные компоненты</h3>'+sourceTable(group)+'</div></details>';
   document.querySelectorAll('#fg-detail details,#demo-settings details').forEach(d=>d.addEventListener('toggle',()=>{detailsOpen[d.dataset.detail]=d.open}));
   $('figma-theme').onchange=e=>{let next=setsOf(id,e.target.value).find(s=>s.name===set.name)||setsOf(id,e.target.value)[0];updateSet(next,'#figma-theme')};
   $('figma-set').onchange=e=>updateSet(group.sets.find(x=>x.id===e.target.value),'#figma-set');
