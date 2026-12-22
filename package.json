@@ -1,0 +1,8 @@
+{
+  "name": "kit-design-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "КИТ — авторская дизайн-система и интерактивная документация",
+  "scripts": {"start": "node serve.cjs", "test": "node ds.cjs check"},
+  "engines": {"node": ">=18"}
+}

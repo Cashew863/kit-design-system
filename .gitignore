@@ -1,0 +1,14 @@
+.DS_Store
+.AppleDouble
+node_modules/
+.env
+.env.*
+*.log
+*.pem
+*.key
+figma-ds-export-*.json
+figma-exporter/
+brand-concepts/
+qa/
+REPORT.md
+WORKLOG.md

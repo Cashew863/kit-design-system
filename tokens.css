@@ -1,0 +1,205 @@
+/* VERIFIED FIGMA SNAPSHOT: figma-ds-export-2026-12-22T22-09-18-320Z.json | 2026-12-22T22:09:17.525Z
+   Paint styles and variable collections intentionally have separate namespaces.
+   See below for explicitly proposed WEB SHELL aliases and metrics. */
+:root {
+  --figma-color-base-jet-black:#0B0C10; /* Base/Jet Black | S:b1e6059590949f0b9e9e26fd0911899936c0dfee, */
+  --figma-color-base-white:#FFFFFF; /* Base/White | S:5a8a275560e6437c40570dece1ea7ed2a34207ce, */
+  --figma-color-blue-50:#F2F5FF; /* Blue/Blue 50 | S:1b33cfcb9f83419080e28e323609e6765dc6b45f, */
+  --figma-color-blue-100:#DCE6FF; /* Blue/Blue 100 | S:2ad109cdf12c616ed33c6c2a35070e1831cb1284, */
+  --figma-color-blue-200:#BDCDFF; /* Blue/Blue 200 | S:390ec7796ff170e923e07254a43cc05c62f2788f, */
+  --figma-color-blue-300:#97AFFF; /* Blue/Blue 300 | S:48df0f59e42225c4db21f821f04fd60a8be9340c, */
+  --figma-color-blue-400:#6F8CFF; /* Blue/Blue 400 | S:36ed8ff00648618019b0b9dae60d6b0ec376e637, */
+  --figma-color-blue-500:#4A66F0; /* Blue/Blue 500 | S:f6db6b5aa645c84f160861b9560a915d5bcd8283, */
+  --figma-color-blue-600:#3350D6; /* Blue/Blue 600 | S:5df1a2b5d3d461a23cba30f8f15965d1cfd387a0, */
+  --figma-color-blue-700:#2740AC; /* Blue/Blue 700 | S:862bbde4827c2a7f271acf33175e2f3115755370, */
+  --figma-color-blue-800:#1C2F7F; /* Blue/Blue 800 | S:c7d64e110307d155487af8ca8dc59cc23d623cae, */
+  --figma-color-blue-900:#122052; /* Blue/Blue 900 | S:ede89402cb33eed96182d29177a51bddb4779cb9, */
+  --figma-color-green-50:#E9F9F0; /* Green/Green 50 | S:8e0d20cdfdc54b5782fd1be98558c0404f7caa4a, */
+  --figma-color-green-100:#C9F0DC; /* Green/Green 100 | S:09735a0c50913a581a53358076082c0c14571df0, */
+  --figma-color-green-200:#A6E6C4; /* Green/Green 200 | S:d478daf75108ab7f2deac27ab3bd8a1733cacd02, */
+  --figma-color-green-300:#6FD3A1; /* Green/Green 300 | S:91c57739c68f8c6d239c1d2ca88cb04cf093a9a6, */
+  --figma-color-green-400:#34B77A; /* Green/Green 400 | S:b04d92c2534d5207ab3cd2f9556a46f217bc207f, */
+  --figma-color-green-500:#12A150; /* Green/Green 500 | S:c7451b425625525554f3305cdbc717a0de57660f, */
+  --figma-color-green-600:#0B7F3E; /* Green/Green 600 | S:2f1fc6d4a507ef4201a6bed760ca6658a8e037af, */
+  --figma-color-green-700:#075F2E; /* Green/Green 700 | S:897671e9fa91a3b50b3052d06ff3c6e42c0f30ef, */
+  --figma-color-green-800:#05401F; /* Green/Green 800 | S:ab04597ee12240c34151c1186b13101b11821f87, */
+  --figma-color-green-900:#032B15; /* Green/Green 900 | S:0d5f80fdf6cdcdd4db67e923b1848f5c74f71d3e, */
+  --figma-color-grey-50:#F7F7F9; /* Grey/Grey 50 | S:53016fa356e37929d6129bdbd14c8139ede7dde5, */
+  --figma-color-grey-100:#EDEDF2; /* Grey/Grey 100 | S:4e69cd5f92f5b04f1fdcd37808f45fdfd8400e69, */
+  --figma-color-grey-200:#DCDDE4; /* Grey/Grey 200 | S:5b832852ce857c98186ba4bcff97b4601523da6f, */
+  --figma-color-grey-300:#C2C4CF; /* Grey/Grey 300 | S:cbc30019822ed29b6786f92832356bcce617ac06, */
+  --figma-color-grey-400:#9A9DAC; /* Grey/Grey 400 | S:d5f0f5e3d9816c61b9408a396ef85abe1483d50d, */
+  --figma-color-grey-500:#71748A; /* Grey/Grey 500 | S:412a257b3c5b6aa4061cbaba287b0838e84196db, */
+  --figma-color-grey-600:#545768; /* Grey/Grey 600 | S:1ddee3c09951d67a6994a06e7f23743795affb5c, */
+  --figma-color-grey-700:#3B3D4B; /* Grey/Grey 700 | S:357c08e810daa90e92e8974cc3ee631186ab6f70, */
+  --figma-color-grey-800:#22242E; /* Grey/Grey 800 | S:6c784d4f99686c1865604f1e74cacd371bf5441b, */
+  --figma-color-grey-900:#0B0C10; /* Grey/Grey 900 | S:2c6781e6af87e3113af563a2acb7317802bd6aaa, */
+  --figma-color-pink-50:#FFF1F7; /* Pink/Pink 50 | S:439bb9e9b5a8a1b2c5dee48a3ff36ca81c718f26, */
+  --figma-color-pink-100:#FFDCEC; /* Pink/Pink 100 | S:1d29587e112d7c68c768b2951a7ec8f961213737, */
+  --figma-color-pink-200:#FFB8D9; /* Pink/Pink 200 | S:b40cdb9d7012a16bad7b223dbe49435d86bc6673, */
+  --figma-color-pink-300:#FF8AC3; /* Pink/Pink 300 | S:d3c31c856dc3aefab603be882afe2f3a7dce417a, */
+  --figma-color-pink-400:#FF4FA5; /* Pink/Pink 400 | S:c46864a88cced1b5d63fb141e51c7413c50e481b, */
+  --figma-color-pink-500:#FF0E83; /* Pink/Pink 500 | S:4d8e5658c1967eb16bacaf59ef35c97f034ff710, */
+  --figma-color-pink-600:#DB0069; /* Pink/Pink 600 | S:69b913eb1bf1e24d458d6f783f20da77e36b35d6, */
+  --figma-color-pink-700:#AE0054; /* Pink/Pink 700 | S:1a19f5684ee982ba25b6686422cd4e4cfbe5f6e3, */
+  --figma-color-pink-800:#7C003D; /* Pink/Pink 800 | S:1e8ef33dfc326e0ff925398529bd7624f3885e97, */
+  --figma-color-pink-900:#4D0026; /* Pink/Pink 900 | S:550875a365c20b7277784a417bfe4c617492ac97, */
+  --figma-color-red-50:#FFF0F1; /* Red/Red 50 | S:f561d93feea11cd0e436240d06cb878e8f6445eb, */
+  --figma-color-red-100:#FFD6D9; /* Red/Red 100 | S:ae7acad39e75fa45f86032398d64b88df946790c, */
+  --figma-color-red-200:#FFB3BA; /* Red/Red 200 | S:c25ffe0f5458be51a22dbfe795c28a404806f6ac, */
+  --figma-color-red-300:#FF8793; /* Red/Red 300 | S:2e899bc8ad3a69600780519c48b5ac630c62aab6, */
+  --figma-color-red-400:#F2556A; /* Red/Red 400 | S:5f851cc9f6ea613cbbef39623a5d759246d3c4b1, */
+  --figma-color-red-500:#E5233D; /* Red/Red 500 | S:4f17d2e35acacf3c38c4cd4441ff1217f49e5dc3, */
+  --figma-color-red-600:#BC1529; /* Red/Red 600 | S:cf3469d9fa8962eea5f4259235b0b8891c30b431, */
+  --figma-color-red-700:#8E0E1E; /* Red/Red 700 | S:0cdb59513da569220944d87696278f85b457484c, */
+  --figma-color-red-800:#600812; /* Red/Red 800 | S:e8252bd1f65620d421b94d135e41f8222367407f, */
+  --figma-color-red-900:#3D050C; /* Red/Red 900 | S:75016d9758f9ba7a843fffe35f835d96fe318450, */
+  --figma-color-yellow-50:#FFF6E5; /* Yellow/Yellow 50 | S:10b2e166cd4b1f29214b3c826777b6b82739c941, */
+  --figma-color-yellow-100:#FFE8BF; /* Yellow/Yellow 100 | S:7e2f021b61c19253ba4017076be5ca0924e2c8eb, */
+  --figma-color-yellow-200:#FFD98F; /* Yellow/Yellow 200 | S:e01cc7177a021e38811351aa891297287960a01e, */
+  --figma-color-yellow-300:#FBC65C; /* Yellow/Yellow 300 | S:feab16b2ba4e51bbfb658ee677bea7bee47452cb, */
+  --figma-color-yellow-400:#F2B23A; /* Yellow/Yellow 400 | S:7f364ce51948f643200abece2b1739810febf195, */
+  --figma-color-yellow-500:#E8A317; /* Yellow/Yellow 500 | S:189408c9cf87ad8a37c7e379eaf4f52189f0c610, */
+  --figma-color-yellow-600:#B87D0A; /* Yellow/Yellow 600 | S:b48ac161a03bcdf100f81b910fa2f57ed2b2fb94, */
+  --figma-color-yellow-700:#8A5C05; /* Yellow/Yellow 700 | S:dd91ce01b2db55aa42888dc72758c1b8d3b29c01, */
+  --figma-color-yellow-800:#5C3D03; /* Yellow/Yellow 800 | S:b6f87cd8c6fb0551bb716c45c342eae8439af151, */
+  --figma-color-yellow-900:#3A2602; /* Yellow/Yellow 900 | S:46d6e10d6e5045ea1ad600a1ac5e44673babe32c, */
+  --figma-light-var-color-blue-blue-100:#DBE0FB; /* Variable collection / Color/Blue/Blue 100 | VariableID:17:1219 */
+  --figma-light-var-color-blue-blue-200:#B7C2F6; /* Variable collection / Color/Blue/Blue 200 | VariableID:17:1226 */
+  --figma-light-var-color-blue-blue-300:#93A4F1; /* Variable collection / Color/Blue/Blue 300 | VariableID:17:1227 */
+  --figma-light-var-color-blue-blue-500:#6F86EC; /* Variable collection / Color/Blue/Blue 500 | VariableID:17:1228 */
+  --figma-light-var-color-blue-blue-700:#4260E6; /* Variable collection / Color/Blue/Blue 700 | VariableID:17:1229 */
+  --figma-light-var-color-blue-blue-800:#1B22A7; /* Variable collection / Color/Blue/Blue 800 | VariableID:17:1230 */
+  --figma-light-var-color-grey-grey-100:#DEDEDE; /* Variable collection / Color/Grey/Grey 100 | VariableID:17:1231 */
+  --figma-light-var-color-grey-grey-200:#C7C7C7; /* Variable collection / Color/Grey/Grey 200 | VariableID:17:1232 */
+  --figma-light-var-color-grey-grey-300:#B0B0B0; /* Variable collection / Color/Grey/Grey 300 | VariableID:17:1233 */
+  --figma-light-var-color-grey-grey-500:#818181; /* Variable collection / Color/Grey/Grey 500 | VariableID:17:1234 */
+  --figma-light-var-color-grey-grey-700:#535353; /* Variable collection / Color/Grey/Grey 700 | VariableID:17:1235 */
+  --figma-light-var-color-grey-grey-800:#3B3B3B; /* Variable collection / Color/Grey/Grey 800 | VariableID:17:1236 */
+  --figma-dark-surface-canvas:#0B0C10; /* Theme / Dark / Surface/Canvas | VariableID:189:677 */
+  --figma-dark-surface-default:#22242E; /* Theme / Dark / Surface/Default | VariableID:189:678 */
+  --figma-dark-surface-muted:#3B3D4B; /* Theme / Dark / Surface/Muted | VariableID:189:679 */
+  --figma-dark-border-default:#545768; /* Theme / Dark / Border/Default | VariableID:189:680 */
+  --figma-dark-border-strong:#71748A; /* Theme / Dark / Border/Strong | VariableID:189:681 */
+  --figma-dark-text-primary:#F7F7F9; /* Theme / Dark / Text/Primary | VariableID:189:682 */
+  --figma-dark-text-secondary:#C2C4CF; /* Theme / Dark / Text/Secondary | VariableID:189:683 */
+  --figma-dark-text-muted:#9A9DAC; /* Theme / Dark / Text/Muted | VariableID:189:684 */
+  --figma-dark-text-placeholder:#9A9DAC; /* Theme / Dark / Text/Placeholder | VariableID:189:685 */
+  --figma-dark-brand-default:#FF0E83; /* Theme / Dark / Brand/Default | VariableID:189:686 */
+  --figma-dark-brand-hover:#DB0069; /* Theme / Dark / Brand/Hover | VariableID:189:687 */
+  --figma-dark-brand-pressed:#AE0054; /* Theme / Dark / Brand/Pressed | VariableID:189:688 */
+  --figma-dark-focus:#6F8CFF; /* Theme / Dark / Focus | VariableID:189:689 */
+  --figma-dark-error:#FF8793; /* Theme / Dark / Error | VariableID:189:690 */
+  --figma-dark-success:#6FD3A1; /* Theme / Dark / Success | VariableID:189:691 */
+  --figma-dark-warning:#FBC65C; /* Theme / Dark / Warning | VariableID:189:692 */
+  --figma-dark-info:#97AFFF; /* Theme / Dark / Info | VariableID:189:693 */
+  --figma-type-display-display-l-size:128px; --figma-type-display-display-l-weight:700; --figma-type-display-display-l-line:1.2000000476837158; --figma-type-display-display-l-tracking:0em; /* Display/Display L | S:584290549454a2bc5b068c1678dae7bc839c4e27, */
+  --figma-type-header-h1-size:96px; --figma-type-header-h1-weight:600; --figma-type-header-h1-line:1.2000000476837158; --figma-type-header-h1-tracking:0em; /* Header/H1 | S:bf8b819067e57c5c576473f872470d009970c735, */
+  --figma-type-header-h2-size:64px; --figma-type-header-h2-weight:500; --figma-type-header-h2-line:1.2000000476837158; --figma-type-header-h2-tracking:0em; /* Header/H2 | S:9af8bbeab6e4e89c4a7fb2cdd3fda9d1c6f75100, */
+  --figma-type-header-h3-size:48px; --figma-type-header-h3-weight:500; --figma-type-header-h3-line:1.2000000476837158; --figma-type-header-h3-tracking:0em; /* Header/H3 | S:d2a75f53600d3786a8ac047c38ad3580a0080a00, */
+  --figma-type-header-h4-size:36px; --figma-type-header-h4-weight:600; --figma-type-header-h4-line:1.2000000476837158; --figma-type-header-h4-tracking:0em; /* Header/H4 | S:c14fa475ea7b9616c5ab84c80ac8bd1870d0d2e3, */
+  --figma-type-header-h5-size:24px; --figma-type-header-h5-weight:600; --figma-type-header-h5-line:1.2000000476837158; --figma-type-header-h5-tracking:0em; /* Header/H5 | S:abb27e1b801b7370466651372f07cfb5f7ea12f3, */
+  --figma-type-header-h6-size:20px; --figma-type-header-h6-weight:600; --figma-type-header-h6-line:1.2000000476837158; --figma-type-header-h6-tracking:0em; /* Header/H6 | S:066ffca591e72d171f5cb3fab08d3c9810ec92b6, */
+  --figma-type-body-l-size:36px; --figma-type-body-l-weight:400; --figma-type-body-l-line:1.2000000476837158; --figma-type-body-l-tracking:0em; /* Body/L | S:4a67976643b1b2360ade821181ec777f0a8b05c7, */
+  --figma-type-body-m-size:24px; --figma-type-body-m-weight:400; --figma-type-body-m-line:1.2000000476837158; --figma-type-body-m-tracking:0em; /* Body/M | S:27ae8031a8df2ac90c60e1936b48f6069c5f27f0, */
+  --figma-type-body-s-size:20px; --figma-type-body-s-weight:400; --figma-type-body-s-line:1.2000000476837158; --figma-type-body-s-tracking:0em; /* Body/S | S:d68171a89aebef6494d679111620f213c4baf0f3, */
+  --figma-type-label-label-size:16px; --figma-type-label-label-weight:600; --figma-type-label-label-line:1.2000000476837158; --figma-type-label-label-tracking:0em; /* Label/Label | S:2f89c93032879efd014e4a48dc7f9d4c85407ee6, */
+  --figma-type-caption-caption-size:14px; --figma-type-caption-caption-weight:400; --figma-type-caption-caption-line:1.2000000476837158; --figma-type-caption-caption-tracking:0em; /* Caption/Caption | S:00f245f2a58daff4d935c105c044cf220b32e3a1, */
+  --figma-type-button-button-size:16px; --figma-type-button-button-weight:600; --figma-type-button-button-line:1.2000000476837158; --figma-type-button-button-tracking:0em; /* Button/Button | S:8da224cc6b8f1cf15a9b305de89e6c7f75d04d77, */
+  --figma-type-overline-overline-size:14px; --figma-type-overline-overline-weight:600; --figma-type-overline-overline-line:1.2000000476837158; --figma-type-overline-overline-tracking:0.5px; /* Overline/Overline | S:bc6482ccc5c9d789182ee128494912b351296966, */
+  --base-jet-black:var(--figma-color-base-jet-black);
+  --base-white:var(--figma-color-base-white);
+  --blue-50:var(--figma-color-blue-50);
+  --blue-100:var(--figma-color-blue-100);
+  --blue-200:var(--figma-color-blue-200);
+  --blue-300:var(--figma-color-blue-300);
+  --blue-400:var(--figma-color-blue-400);
+  --blue-500:var(--figma-color-blue-500);
+  --blue-600:var(--figma-color-blue-600);
+  --blue-700:var(--figma-color-blue-700);
+  --blue-800:var(--figma-color-blue-800);
+  --blue-900:var(--figma-color-blue-900);
+  --green-50:var(--figma-color-green-50);
+  --green-100:var(--figma-color-green-100);
+  --green-200:var(--figma-color-green-200);
+  --green-300:var(--figma-color-green-300);
+  --green-400:var(--figma-color-green-400);
+  --green-500:var(--figma-color-green-500);
+  --green-600:var(--figma-color-green-600);
+  --green-700:var(--figma-color-green-700);
+  --green-800:var(--figma-color-green-800);
+  --green-900:var(--figma-color-green-900);
+  --grey-50:var(--figma-color-grey-50);
+  --grey-100:var(--figma-color-grey-100);
+  --grey-200:var(--figma-color-grey-200);
+  --grey-300:var(--figma-color-grey-300);
+  --grey-400:var(--figma-color-grey-400);
+  --grey-500:var(--figma-color-grey-500);
+  --grey-600:var(--figma-color-grey-600);
+  --grey-700:var(--figma-color-grey-700);
+  --grey-800:var(--figma-color-grey-800);
+  --grey-900:var(--figma-color-grey-900);
+  --pink-50:var(--figma-color-pink-50);
+  --pink-100:var(--figma-color-pink-100);
+  --pink-200:var(--figma-color-pink-200);
+  --pink-300:var(--figma-color-pink-300);
+  --pink-400:var(--figma-color-pink-400);
+  --pink-500:var(--figma-color-pink-500);
+  --pink-600:var(--figma-color-pink-600);
+  --pink-700:var(--figma-color-pink-700);
+  --pink-800:var(--figma-color-pink-800);
+  --pink-900:var(--figma-color-pink-900);
+  --red-50:var(--figma-color-red-50);
+  --red-100:var(--figma-color-red-100);
+  --red-200:var(--figma-color-red-200);
+  --red-300:var(--figma-color-red-300);
+  --red-400:var(--figma-color-red-400);
+  --red-500:var(--figma-color-red-500);
+  --red-600:var(--figma-color-red-600);
+  --red-700:var(--figma-color-red-700);
+  --red-800:var(--figma-color-red-800);
+  --red-900:var(--figma-color-red-900);
+  --yellow-50:var(--figma-color-yellow-50);
+  --yellow-100:var(--figma-color-yellow-100);
+  --yellow-200:var(--figma-color-yellow-200);
+  --yellow-300:var(--figma-color-yellow-300);
+  --yellow-400:var(--figma-color-yellow-400);
+  --yellow-500:var(--figma-color-yellow-500);
+  --yellow-600:var(--figma-color-yellow-600);
+  --yellow-700:var(--figma-color-yellow-700);
+  --yellow-800:var(--figma-color-yellow-800);
+  --yellow-900:var(--figma-color-yellow-900);
+  --base-black:var(--figma-color-base-jet-black);
+}
+/* Official Inter variable WOFF2, bundled locally; OFL license in fonts/Inter-LICENSE.txt. Source: https://github.com/rsms/inter */
+@font-face { font-family: Inter; src: url("fonts/InterVariable.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+/* WEB SHELL aliases: proposed mappings for this documentation website, not additional Figma variables.
+   Light: choose from verified Paint styles; light variable collection has only Blue/Grey primitives.
+   Dark: exact semantic variable values where roles match; other web roles use verified style values. */
+:root {
+  --font:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  --page:var(--figma-color-grey-50); --panel:var(--figma-color-base-white); --raised:var(--figma-color-grey-100);
+  --ink:var(--figma-color-base-jet-black); --muted:var(--figma-color-grey-600);
+  --line:var(--figma-color-grey-200); --control-line:var(--figma-color-grey-500);
+  --accent:var(--figma-color-blue-600); --accent-soft:var(--figma-color-blue-50); --accent-hover:var(--figma-color-blue-800);
+  --pink:var(--figma-color-pink-700); --pink-soft:var(--figma-color-pink-50); --on-accent:var(--figma-color-base-white);
+  --success:var(--figma-color-green-700); --success-soft:var(--figma-color-green-50);
+  --danger:var(--figma-color-red-700); --danger-soft:var(--figma-color-red-50);
+  --warning:var(--figma-color-yellow-800); --warning-soft:var(--figma-color-yellow-50); --focus:var(--figma-color-blue-600);
+  /* Web documentation layout only — not exported spacing/grid/radius token collections. */
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:24px; --space-6:32px; --space-7:48px; --space-8:64px;
+  --radius-s:8px; --radius-m:12px; --radius-l:20px; --radius-pill:999px;
+  --shadow:0 20px 50px #0b0c100f; --sidebar:244px; --header:76px;
+}
+[data-theme="dark"] {
+  --page:var(--figma-dark-surface-canvas); --panel:var(--figma-dark-surface-default); --raised:var(--figma-dark-surface-muted);
+  --ink:var(--figma-dark-text-primary); --muted:var(--figma-dark-text-secondary);
+  --line:var(--figma-dark-border-default); --control-line:var(--figma-dark-border-strong);
+  --accent:var(--figma-dark-info); --accent-soft:var(--figma-color-blue-900); --accent-hover:var(--figma-color-blue-200);
+  --pink:var(--figma-color-pink-300); --pink-soft:var(--figma-color-pink-900); --on-accent:var(--figma-color-base-jet-black);
+  --success:var(--figma-dark-success); --success-soft:var(--figma-color-green-900);
+  --danger:var(--figma-dark-error); --danger-soft:var(--figma-color-red-900);
+  --warning:var(--figma-dark-warning); --warning-soft:var(--figma-color-yellow-900); --focus:var(--figma-dark-focus);
+  --shadow:0 16px 60px #0003;
+}

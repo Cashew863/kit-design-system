@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>try{if(localStorage.getItem("ds-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<title>КИТ — дизайн-система</title>
+<link rel="icon" type="image/svg+xml" href="brand/favicon.svg">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="light-layout.css">
+<link rel="stylesheet" href="actual-foundations.css">
+<link rel="stylesheet" href="component-details.css">
+<link rel="stylesheet" href="site-themes.css">
+<script defer src="figma-icons.js"></script>
+<script defer src="actual-foundations.js"></script>
+<script defer src="components-data.js"></script>
+<script defer src="actual-components.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">К содержанию</a>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="КИТ, главная страница">
+    <img class="brand-logo brand-logo-light" src="brand/logo-light.svg" alt="" width="208" height="64"><img class="brand-logo brand-logo-dark" src="brand/logo-dark.svg" alt="" width="208" height="64">
+  </a>
+  <div class="top-actions">
+    <button class="ds-action ds-outline ds-sm theme-toggle" id="theme-toggle" type="button" aria-label="Включить тёмную тему" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Тёмная тема</span></button>
+    <button class="search-trigger ds-action ds-outline ds-sm" id="search-trigger" type="button" aria-label="Поиск в документации">Поиск<span aria-hidden="true"> ⌕</span></button>
+    <a class="external-link ds-action ds-outline" href="https://www.figma.com/design/X7wtdyCqykxlfwDKdm9HkM/?node-id=122-331" target="_blank" rel="noopener noreferrer">Figma <span aria-hidden="true">↗</span></a>
+    <button class="icon-btn mobile-toggle" id="mobile-toggle" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Открыть меню">☰</button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Разделы документации">
+  <p class="sidebar-version">Разделы</p>
+  <nav id="navigation"></nav>
+</aside>
+<main id="main" tabindex="-1">
+  <div id="content" class="content"></div>
+  <footer><span>КИТ · дизайн-система</span><span class="footer-authors">Авторы: Поткин Никита и Малыгина Ангелина</span><a class="footer-home-link" href="#home">На главную ↑</a></footer>
+</main>
+</div>
+<dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+  <form method="dialog" class="search-box"><label id="search-title" for="search-field">Поиск по дизайн-системе</label><button id="search-close" type="button" class="icon-btn" aria-label="Закрыть поиск">×</button>
+  <input id="search-field" type="search" placeholder="Например, кнопка, стрелка, #FF0E83" autocomplete="off">
+  </form>
+  <div id="search-results"></div>
+</dialog>
+<div id="toast" role="status" aria-live="polite" class="toast"></div>
+<noscript>Для просмотра интерактивной документации включите JavaScript. Внешние зависимости не требуются.</noscript>
+</body>
+</html>

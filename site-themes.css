@@ -1,0 +1,102 @@
+/* Global design-system theme. Palette primitives and Figma preview colors remain untouched. */
+:root{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+.theme-toggle{min-height:40px;gap:8px}
+.theme-icon{display:block;width:20px;height:20px;object-fit:contain;flex:0 0 20px}
+body[data-route=home] .top-actions{display:flex}
+body[data-route=home] .top-actions>*:not(.theme-toggle){display:none}
+[data-theme=dark] body,[data-theme=dark] .topbar{background:var(--page);color:var(--ink)}
+[data-theme=dark] .ds-action:not(.ds-outline){background:var(--accent);color:var(--on-accent)}
+[data-theme=dark] .ds-action:not(.ds-outline):hover{background:var(--accent-hover);color:var(--on-accent)}
+[data-theme=dark] .ds-outline{background:var(--panel);color:var(--ink);border-color:var(--control-line)}
+[data-theme=dark] .ds-outline:hover{background:var(--raised);color:var(--ink)}
+[data-theme=dark] .nav-group a[aria-current=page]{background:var(--pink-soft);color:var(--pink)}
+[data-theme=dark] .nav-group summary:hover{background:var(--panel)}
+[data-theme=dark] .landing-card,[data-theme=dark] .resource-card,[data-theme=dark] .wide-resource,[data-theme=dark] .agent-card,[data-theme=dark] .command-row code{background:var(--panel)}
+[data-theme=dark] .landing-card:hover,[data-theme=dark] .resource-card:hover,[data-theme=dark] .wide-resource:hover{background:var(--raised)}
+[data-theme=dark] .visual-doc{background:var(--raised);box-shadow:none}
+[data-theme=dark] .visual-doc span{background:var(--line)}
+[data-theme=dark] .landing-icon,[data-theme=dark] .resource-icon,[data-theme=dark] .theme-icon{filter:invert(1)}
+[data-theme=dark] .mini-input{background:var(--raised)}
+[data-theme=dark] .mini-button{background:var(--accent);color:var(--on-accent)}
+[data-theme=dark] .mini-icon{filter:none}
+[data-theme=dark] .mini-chip{background:var(--pink-soft);color:var(--pink)}
+[data-theme=dark] .ds-foundations{--fd-ink:var(--ink);--fd-muted:var(--muted);--fd-border:var(--line);--fd-strong:var(--control-line);--fd-white:var(--panel);--fd-soft:var(--raised);--fd-blue:var(--accent);--fd-blue-soft:var(--accent-soft)}
+[data-theme=dark] .ds-foundations .fd-icon-card{background:var(--panel)}
+[data-theme=dark] .ds-foundations .fd-icon-card:hover{background:var(--raised)}
+[data-theme=dark] .ds-foundations .fd-icon-card[aria-pressed=true]{background:var(--accent-soft)}
+[data-theme=dark] .ds-foundations .fd-icon-inspector{background:var(--panel)}
+[data-theme=dark] .ds-foundations .fd-icon-preview{background:var(--page)}
+[data-theme=dark] .fd-icon-card img,[data-theme=dark] .fd-icon-preview img,[data-theme=dark] .fd-icon-close img{filter:invert(1)}
+[data-theme=dark] .ds-foundations .fd-icon-more select{background:var(--page)}
+[data-theme=dark] .ds-foundations .fd-icon-style-tabs{background:var(--panel)}
+[data-theme=dark] .fg-playground{border-color:var(--line);background:var(--panel)}
+[data-theme=dark] .fg-playground .pg-header{background:var(--panel);border-color:var(--line)}
+[data-theme=dark] .fg-playground .pg-settings{background:var(--panel);border-color:var(--line)}
+[data-theme=dark] .fg-playground .reset,[data-theme=dark] .fg-detail .copy-code,[data-theme=dark] .fg-playground .setting select,[data-theme=dark] .fg-playground .setting .field{background:var(--panel);color:var(--ink);border-color:var(--control-line)}
+[data-theme=dark] .fg-playground .reset:hover,[data-theme=dark] .fg-detail .copy-code:hover{background:var(--raised)}
+[data-theme=dark] .fg-playground .setting select:disabled{background:var(--raised);color:var(--muted)}
+[data-theme=dark] .fg-playground .setting,[data-theme=dark] .fg-setting legend,[data-theme=dark] .fg-check,[data-theme=dark] .fg-details summary,[data-theme=dark] .fg-data-content h3{color:var(--ink)}
+[data-theme=dark] .fg-option span{background:var(--panel);color:var(--muted);border-color:var(--control-line)}
+[data-theme=dark] .fg-option:hover span{background:var(--raised)}
+[data-theme=dark] .fg-option input:checked+span{background:var(--accent-soft);border-color:var(--focus);color:var(--accent)}
+[data-theme=dark] .fg-check input{accent-color:var(--accent)}
+[data-theme=dark] .fg-extra,[data-theme=dark] .fg-detail .fg-details,[data-theme=dark] .fg-metrics,[data-theme=dark] .fg-metrics>div{border-color:var(--line)}
+[data-theme=dark] .fg-extra summary,[data-theme=dark] .fg-small-note,[data-theme=dark] .fg-details summary:after,[data-theme=dark] .fg-details summary span,[data-theme=dark] .fg-metrics small{color:var(--muted)}
+[data-theme=dark] .fg-code-row,[data-theme=dark] .fg-matrix thead th{background:var(--raised)}
+#fg-stage[data-figma-theme=light]{color-scheme:light}
+#fg-stage[data-figma-theme=dark]{color-scheme:dark;background:var(--figma-dark-surface-canvas);color:var(--figma-dark-text-primary)}
+@media(max-width:720px){.theme-toggle{width:40px;min-width:40px;padding:0;gap:0;justify-content:center}.theme-label{display:none}}
+@media(max-width:480px){body:not([data-route=home]) .top-actions .external-link{display:none}.theme-toggle{flex:0 0 40px}}
+:root{--text-muted:var(--figma-color-grey-500)}
+:root[data-theme=dark]{--text-muted:var(--figma-dark-text-muted)}
+/* Color documentation: semantic examples before the unchanged original swatches. */
+.ds-foundations .fd-color-toolbar{margin:0 0 32px}
+.ds-foundations .fd-color-toolbar .fd-flex{max-width:100%}
+.ds-foundations .fd-color-toolbar input{height:48px;border-radius:16px}
+.ds-foundations .fd-semantic-heading{margin:0 0 20px}
+.ds-foundations .fd-semantic-heading h2{font:var(--figma-type-header-h5-weight) var(--figma-type-header-h5-size)/var(--figma-type-header-h5-line) var(--font);margin:0 0 8px}
+.ds-foundations .fd-semantic-section{margin:0 0 32px}
+.ds-foundations .fd-semantic-section h3{font:var(--figma-type-header-h6-weight) var(--figma-type-header-h6-size)/var(--figma-type-header-h6-line) var(--font);margin:0 0 16px}
+.ds-foundations .fd-semantic-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ds-foundations .fd-semantic-card{display:flex;align-items:center;gap:12px;text-align:left;background:var(--fd-white);color:var(--fd-ink);min-width:0;border:1px solid var(--fd-border);border-radius:16px;padding:18px;cursor:pointer}
+.ds-foundations .fd-semantic-card:hover{outline:1px solid var(--fd-blue)}
+.ds-foundations .fd-semantic-info{display:grid;gap:8px;min-width:0}
+.ds-foundations .fd-semantic-info strong{font:500 16px/1.2 Inter,sans-serif;overflow-wrap:anywhere}
+.ds-foundations .fd-semantic-info code{font-size:14px;white-space:nowrap;color:var(--fd-muted)}
+.ds-foundations .fd-semantic-surface .fd-semantic-card{align-items:flex-start;background:var(--role-color);color:var(--role-contrast);min-height:112px;flex-direction:column;justify-content:flex-end}
+.ds-foundations .fd-semantic-surface .fd-semantic-sample{display:none}
+.ds-foundations .fd-semantic-surface .fd-semantic-info code{color:var(--role-contrast)}
+.ds-foundations .fd-semantic-text .fd-semantic-card{background:transparent;border-color:transparent;padding:16px 0;gap:16px}
+.ds-foundations .fd-semantic-text .fd-semantic-sample{font:600 36px/1.2 Inter,sans-serif;color:var(--role-color)}
+.ds-foundations .fd-semantic-state{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ds-foundations .fd-semantic-state .fd-semantic-sample{display:block;width:32px;height:32px;background:var(--role-color);border-radius:8px;flex:none}
+.ds-foundations .fd-palette,.ds-foundations .fd-theme-variables{border-top:1px solid var(--fd-border);padding-top:32px;margin-top:40px}
+.ds-foundations .fd-color-group{margin-bottom:28px}
+.ds-foundations .fd-color-group>.fd-section{margin:20px 0 12px}
+.ds-foundations .fd-color-grid{gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,90px),1fr))}
+.ds-foundations .fd-color-card{border-radius:12px;transition:none}
+.ds-foundations .fd-color-patch{height:76px}
+.ds-foundations .fd-color-name{padding:10px 8px 2px}
+.ds-foundations .fd-color-card code{padding:2px 8px 10px}
+@media(max-width:1050px){.ds-foundations .fd-semantic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:450px){.ds-foundations .fd-semantic-card{padding:12px;gap:8px}.ds-foundations .fd-semantic-info strong{font-size:14px}.ds-foundations .fd-semantic-info code{font-size:12px}.ds-foundations .fd-semantic-text .fd-semantic-sample{font-size:28px}.ds-foundations .fd-semantic-text .fd-semantic-card{gap:8px}.ds-foundations .fd-semantic-grid{gap:10px}.ds-foundations .fd-semantic-state .fd-semantic-sample{width:20px;height:20px}}
+/* Match semantic swatches to the actual shell surfaces, not abstract names. */
+:root{--site-canvas:var(--panel);--site-card:var(--page)}
+:root[data-theme=dark]{--site-canvas:var(--page);--site-card:var(--panel)}
+/* Search is useful from the home page too, and catalog match labels can wrap. */
+body[data-route=home] .top-actions #search-trigger{display:inline-flex}
+.search-dialog .result strong{min-width:0;overflow-wrap:anywhere}
+.search-dialog .result small{white-space:nowrap;flex:0 0 auto;text-align:right}
+/* Only the landing page shows authors instead of a redundant home link. */
+footer .footer-authors{display:none}
+body[data-route=home] footer .footer-authors{display:inline}
+body[data-route=home] footer .footer-home-link{display:none}
+
+/* КИТ: selected vector identity, both theme variants share the same mark. */
+.brand .brand-logo{display:block;height:36px;width:auto;max-width:128px;object-fit:contain;flex:none}
+.brand .brand-logo-dark{display:none}
+[data-theme=dark] .brand .brand-logo-light{display:none}
+[data-theme=dark] .brand .brand-logo-dark{display:block}
+@media(max-width:768px){.brand .brand-logo{height:30px;max-width:100px}}
+@media(max-width:360px){.brand .brand-logo{height:28px;max-width:94px}}
