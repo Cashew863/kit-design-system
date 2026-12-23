@@ -41,16 +41,177 @@ function header(id,title,desc){return '<header class="page-header"><h1>'+safe(ti
 function tile(id,desc,index){return '<a href="#'+id+'" class="tile"><span class="tile-top"><span class="index">'+String(index).padStart(2,'0')+'</span><span class="tile-arrow">↗</span></span><strong>'+safe(byKey[id].title)+'</strong><span>'+safe(desc)+'</span></a>'}
 function section(title,small=''){return '<div class="section-heading"><h2>'+safe(title)+'</h2><small>'+safe(small)+'</small></div>'}
 function notice(text){return '<div class="notice"><strong>Статус</strong><p>'+safe(text)+'</p></div>'}
-function sourceIcon(id,cls=''){const svg=window.DS_ICON_SVGS?.[id];return svg?'<img aria-hidden="true" alt="" class="'+cls+'" src="data:image/svg+xml,'+encodeURIComponent(svg)+'">':''}
-function homeCard(id,title,desc,visual){return '<a class="landing-card" href="#'+id+'"><div class="landing-card-copy"><h2>'+safe(title)+'</h2><p>'+safe(desc)+'</p></div><div aria-hidden="true" class="landing-visual">'+visual+'</div></a>'}
-function home(){return '<section class="landing-intro"><div><h1>КИТ</h1><p>Дизайн-система для создания интерфейсов.</p></div><div class="landing-actions"><a class="ds-action" href="https://github.com/Cashew863/kit-design-system" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="ds-action ds-outline" href="https://www.figma.com/design/X7wtdyCqykxlfwDKdm9HkM/?node-id=122-331" target="_blank" rel="noopener noreferrer">Figma ↗</a></div></section><div class="landing-grid">'+homeCard('start','Документация','Начало работы и рекомендации для агентов.','<div class="motion-doc-art"><div class="motion-doc-back"></div><div class="visual-doc">'+sourceIcon('56:5890','landing-icon')+'<span></span><span></span><span></span></div></div>')+homeCard('typography','Основы','Цвет, типографика, отступы, сетки и иконки.','<div class="visual-foundations"><span class="sample-aa">Aa</span><div class="color-strip"><i></i><i></i><i></i><i></i></div></div>')+homeCard('button','Компоненты','Интерактивные примеры, варианты и состояния.','<div class="visual-components"><span class="mini-input">Поле ввода</span><span class="mini-button">Button '+sourceIcon('56:13727','mini-icon')+'</span><span class="mini-chip">Выбрано</span></div>')+'</div>'}
+// Original SVGs extracted with "node ds.cjs svg <id>". Avoid loading the entire icon catalog for the shell.
+function sourceIcon(id,cls=''){
+ return '<img aria-hidden="true" alt="" class="'+cls+'" src="shell-icons/'+id.replace(':','-')+'.svg">';
+}
+// Each sheet is an original paint style. Only the illustration changes palettes.
+const families = ['Blue', 'Pink', 'Green', 'Yellow', 'Red'];
+let paletteIndex = 0;
+function whaleArt(){
+ const currents = Array.from({length:11},(_,i)=>{
+  const n=i-5;
+  return `<path d="M0 ${185+n*9} C150 ${18+n*15} 375 ${362+n*13} 660 ${120+n*10}"/>`;
+ }).join('');
+ const sheets = [4,3,2,1,0].map(i=>`
+   <g transform="translate(${i*24} ${i*6})">
+     <g class="whale-sheet" style="--depth:${i};--tone:var(--tone-${i})">
+       <use href="#whale-form" class="whale-edge" y="4"/>
+       <use href="#whale-form" class="whale-face"/>
+       ${i===0?'<circle class="whale-eye" cx="197.6" cy="176.95" r="13.375"/>':''}
+     </g>
+   </g>`).join('');
+ return `<div class="palette">
+   <button type="button" class="palette-next" aria-label="Сменить цвет кита" aria-describedby="paint-value">
+     <svg class="whale-art" viewBox="0 0 660 340" fill="none" aria-hidden="true" focusable="false">
+       <defs>
+         <g id="whale-form"><use href="#kit-whale" transform="translate(112 -21) scale(5.35)"/></g>
+         <linearGradient id="current-ink">
+           <stop stop-color="var(--tone-1)" stop-opacity="0"/>
+           <stop offset=".26" stop-color="var(--tone-1)"/>
+           <stop offset=".74" stop-color="var(--tone-1)"/>
+           <stop offset="1" stop-color="var(--tone-1)" stop-opacity="0"/>
+         </linearGradient>
+       </defs>
+       <g class="currents" stroke="url(#current-ink)" stroke-width="1">${currents}</g>
+       <g stroke="currentColor" stroke-width="1.3">
+         <path d="M118 43h14m-7-7v14M118 292h14m-7-7v14M544 43h14m-7-7v14M544 292h14m-7-7v14"/>
+       </g>
+       <g class="whale-stack">${sheets}</g>
+     </svg>
+     <span class="palette-pointer" aria-hidden="true">
+       <svg viewBox="0 0 30 32" width="30" height="32" fill="currentColor"><path d="M2 2L28 17L16 19L10 30Z" stroke="var(--site-canvas)" stroke-width="2.5" stroke-linejoin="round"/></svg>
+       <span>Сменить цвет</span>
+     </span>
+   </button>
+   <button class="palette-copy" type="button">
+     <span class="paint-swatch"></span>
+     <span id="paint-value" aria-live="polite" aria-atomic="true"><b></b> <span></span></span>
+     ${sourceIcon('56:15740','copy-glyph')}
+   </button>
+ </div>`;
+}
+function mountPalette(){
+ const stage=document.querySelector('.palette'),label=$('paint-value');
+ const copyPaint=stage.querySelector('.palette-copy');
+ const styles=getComputedStyle(document.documentElement);
+ function update(){
+  const name=families[paletteIndex],prefix='--figma-color-'+name.toLowerCase()+'-';
+  const hex=styles.getPropertyValue(prefix+'500').trim();
+  for(let i=0;i<5;i++)stage.style.setProperty('--tone-'+i,'var('+prefix+(500-i*100)+')');
+  label.firstElementChild.textContent=name+' 500';
+  label.lastElementChild.textContent=hex;
+  copyPaint.setAttribute('aria-label','Копировать '+name+' 500, '+hex);
+  copyPaint.title='Скопировать '+hex;
+ }
+ update();
+ stage.querySelector('.palette-next').onclick=()=>{
+  paletteIndex=(paletteIndex+1)%families.length;
+  update();
+  window.KITMotion?.swim(stage);
+ };
+ copyPaint.onclick=()=>copy(label.lastElementChild.textContent);
+}
+function homeCard(id,title,desc,visual){
+ return `<a class="landing-card" href="#${id}">
+   <div class="landing-card-copy">
+     <h2>${safe(title)}</h2>${sourceIcon('56:13727','section-arrow')}
+     <p>${safe(desc)}</p>
+   </div>
+   <div aria-hidden="true" class="landing-visual">${visual}</div>
+ </a>`;
+}
+function home(){
+ const pages=`<div class="motion-doc-art">
+    <div class="doc-sheet"></div><div class="doc-sheet"></div>
+    <div class="visual-doc">${sourceIcon('56:5890','landing-icon')}<span></span><span></span><span></span></div>
+  </div>`;
+ const type=`<div class="visual-foundations">
+    <span class="sample-aa"><i></i>Aa<i></i></span>
+    <div class="color-strip"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>`;
+ const parts=`<div class="visual-components">
+    <span class="mini-input">Поле ввода</span>
+    <span class="mini-button">Button ${sourceIcon('56:13727','mini-icon')}</span>
+    <span class="mini-chip">Выбрано</span>
+  </div>`;
+ return `<section class="landing-intro" aria-labelledby="landing-title">
+    <div class="landing-copy">
+      <h1 id="landing-title">КИТ</h1>
+      <p>Дизайн-система для создания интерфейсов.</p>
+      <div class="landing-actions">
+        <a class="ds-action" href="https://github.com/Cashew863/kit-design-system" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a class="ds-action ds-outline" href="https://www.figma.com/design/X7wtdyCqykxlfwDKdm9HkM/?node-id=122-331" target="_blank" rel="noopener noreferrer">Figma ↗</a>
+      </div>
+    </div>
+    ${whaleArt()}
+  </section>
+  <div class="landing-grid">
+    ${homeCard('start','Документация','Начало работы и рекомендации для агентов.',pages)}
+    ${homeCard('typography','Основы','Цвет, типографика, отступы, сетки и иконки.',type)}
+    ${homeCard('button','Компоненты','Интерактивные примеры, варианты и состояния.',parts)}
+  </div>`;
+}
 function start(){return header('start','Начало работы','Материалы и инструменты для использования дизайн-системы.')+'<div class="resource-grid resource-grid-with-git"><a class="resource-card" href="https://github.com/Cashew863/kit-design-system" target="_blank" rel="noopener noreferrer">'+sourceIcon('56:5887','resource-icon')+'<h2>GitHub</h2><p>Контракты компонентов, токены, SVG и инструкции для агентов.</p><span class="resource-action">Открыть репозиторий ↗</span></a><a class="resource-card" href="https://www.figma.com/design/X7wtdyCqykxlfwDKdm9HkM/?node-id=122-331" target="_blank" rel="noopener noreferrer">'+sourceIcon('56:5890','resource-icon')+'<h2>Figma</h2><p>Исходные стили, переменные, компоненты.</p><span class="resource-action">Открыть файл ↗</span></a><a class="resource-card" href="tokens.css" target="_blank" rel="noopener">'+sourceIcon('56:5887','resource-icon')+'<h2>Токены CSS</h2><p>Проверенные значения и стили для вёрстки.</p><span class="resource-action">Открыть файл ↗</span></a></div><a class="wide-resource" href="#agents"><div><h2>Работа с агентами</h2><p>Инструкция и команды для работы с дизайн-системой.</p></div>'+sourceIcon('56:13727','resource-icon')+'</a><details class="docs-extra"><summary>Об источнике данных</summary><p>Локальная выгрузка из Figma от 22.12.2026. Веб-примеры адаптированы; при отсутствии исходных слоёв и свойств используйте ссылку на компонент. У Number и Uploader нет подтверждённых тёмных наборов.</p></details>'}
 const agentPrompt='Используй авторскую дизайн-систему КИТ из https://github.com/Cashew863/kit-design-system. Открой START-HERE.md и AGENTS.md, выбери нужные контракты, токены и SVG. Используй реальные варианты и точные свойства из каталога. Соблюдай стили Inter, цвета, размеры, состояния и доступность. Если необходимого варианта нет, отметь это как адаптацию. Проверь данные и готовый интерфейс. Задачу интерфейса я опишу отдельно.';
 const agentCommands=[['Поиск по задаче','node ds.cjs query кнопка'],['Найти компонент','node ds.cjs component Button'],['Проверить вариант',`node ds.cjs select button '{"Size":"medium","State":"focused"}' dark`],['Получить токен','node ds.cjs token Pink'],['Найти иконку','node ds.cjs icon Add'],['Проверить данные','npm test']];
 function agents(){return header('agents','Работа с агентами','Используйте дизайн-систему как источник для задач вёрстки.')+'<section class="agent-card"><div class="agent-card-head"><h2>Инструкция для агента</h2><button class="ds-action ds-outline ds-sm" data-doc-copy="prompt" type="button">Копировать</button></div><p class="agent-prompt">'+safe(agentPrompt)+'</p></section><section class="agent-commands"><h2>Локальные команды</h2><p class="meta">Выполняйте в скачанном репозитории КИТ (Node.js 18+).</p><div class="command-list">'+agentCommands.map(([label,cmd],i)=>'<div class="command-row"><span>'+safe(label)+'</span><code>'+safe(cmd)+'</code><button class="ds-action ds-outline ds-sm" data-doc-copy="'+i+'" type="button" aria-label="Копировать '+safe(label)+'">Копировать</button></div>').join('')+'</div></section><a class="wide-resource agent-repo-link" href="https://github.com/Cashew863/kit-design-system" target="_blank" rel="noopener noreferrer"><div><h2>Репозиторий на GitHub</h2><p>Откройте START-HERE, контракты и машиночитаемые данные КИТ.</p></div>'+sourceIcon('56:13727','resource-icon')+'</a>'}
 function examples(){return header('examples','Примеры страниц','Одна композиция показывает, как разные группы компонентов могут работать вместе.')+notice('Этот пример — веб-композиция на основе структуры системы, не копия Page examples. Исходные варианты доступны на отдельных страницах компонентов.')+'<div class="example-panel"><h3>Новый проект <span class="badge neutral">Черновик</span></h3><p>Проверьте взаимодействие с формой, не отправляя данные на сервер.</p><form id="example-form"><label class="demo-field" style="width:100%">Название проекта<input class="field" required placeholder="Например, Исследование"></label><label class="demo-field" style="width:100%">Команда<select class="field"><option>Дизайн</option><option>Разработка</option><option>Продукт</option></select></label><label class="demo-field" style="width:100%">Описание<textarea class="field" placeholder="Цель и контекст"></textarea></label><label class="switch"><input type="checkbox" role="switch"><span class="switch-track"></span><span>Уведомления</span></label><div class="demo-group"><button class="demo-btn">Сохранить</button><button class="demo-btn outline" type="reset">Очистить</button></div><div id="example-feedback" class="feedback" role="status"></div></form></div>'}
-function render(focus=false){
- const id=currentRoute(),shellBefore=window.KITMotion?.captureShell(id);document.body.dataset.route=id;nav(id);
+// Keep search metadata available immediately. Fetch full SVG and variant data only on demand.
+const modules=new Map();
+function loadScript(src){
+ if(!modules.has(src)){
+  const ready=new Promise((resolve,reject)=>{
+   const script=document.createElement('script');
+   script.src=src;
+   script.onload=resolve;
+   script.onerror=()=>{modules.delete(src);script.remove();reject(new Error('Не удалось загрузить '+src))};
+   document.head.append(script);
+  });
+  modules.set(src,ready);
+ }
+ return modules.get(src);
+}
+function routeAssets(id){
+ if(id!=='icons'&&!docs[id])return;
+ const icons=loadScript('figma-icons.js?v=077fc46d4fea');
+ if(id==='icons')return icons;
+ const components=loadScript('components-data.js?v=e7b7d0271555')
+   .then(()=>loadScript('actual-components.js?v=598e91639503'));
+ return Promise.all([icons,components]);
+}
+let navigationId=0;
+async function render(focus=false){
+ const id=currentRoute(),ticket=++navigationId,content=$('content');
+ const shellBefore=window.KITMotion?.captureShell(id);
+ document.body.dataset.route=id;
+ nav(id);
+ document.title=id==='home'?'КИТ — дизайн-система':byKey[id].title+' · КИТ';
+ window.KITMotion?.shell(shellBefore,id);
+ if(focus){window.scrollTo(0,0);$('main').focus({preventScroll:true})}
+ content.removeAttribute('aria-busy');
+ if(pendingCatalogSearch?.id!==id)pendingCatalogSearch=null;
+ const assets=routeAssets(id);
+ if(assets){
+  content.setAttribute('aria-busy','true');
+  const loading=setTimeout(()=>{
+   if(ticket===navigationId)content.innerHTML=header(id,byKey[id].title,'Загрузка…');
+  },140);
+  try{await assets}
+  catch(error){
+   if(ticket!==navigationId)return;
+   console.error(error);
+   content.innerHTML=header(id,byKey[id].title,'Не удалось загрузить данные раздела.')+
+    '<button type="button" class="ds-action" id="reload-section">Повторить</button>';
+   $('reload-section').onclick=()=>render(true);
+   return;
+  }finally{
+   clearTimeout(loading);
+   if(ticket===navigationId)content.removeAttribute('aria-busy');
+  }
+  // A slower request must never replace a more recent route.
+  if(ticket!==navigationId||currentRoute()!==id)return;
+ }
  const foundations=window.DS_FOUNDATIONS;
  const pageFns={home,start,agents};
  if(['typography','colors','grids','spacing','icons'].includes(id)){
@@ -60,14 +221,14 @@ function render(focus=false){
   const c=window.DS_COMPONENTS;
   $('content').innerHTML=c.renderPage(id,docs[id],header);
   c.mount(id,{copy});
- }else $('content').innerHTML=pageFns[id]();
- document.title=id==='home'?'КИТ — дизайн-система':byKey[id].title+' · КИТ';
+ }else {
+  content.innerHTML=pageFns[id]();
+  if(id==='home')mountPalette();
+ }
  if(id==='agents')document.querySelectorAll('[data-doc-copy]').forEach(b=>b.onclick=()=>copy(b.dataset.docCopy==='prompt'?agentPrompt:agentCommands[Number(b.dataset.docCopy)][1]));
  if(id==='examples'){$('example-form').onsubmit=e=>{e.preventDefault();$('example-feedback').textContent='Форма заполнена локально. Данные не отправлены.'};$('example-form').onreset=()=>$('example-feedback').textContent=''};
- if(focus){window.scrollTo(0,0);$('main').focus({preventScroll:true})}
  if(pendingCatalogSearch?.id===id){const p=pendingCatalogSearch;pendingCatalogSearch=null;applyCatalogSearch(id,p.query)}
- window.KITMotion?.shell(shellBefore,id);
- window.KITMotion?.page($('content'));
+ window.KITMotion?.page(content);
 }
 function setMenu(open){const sidebar=$('sidebar'),was=sidebar.classList.contains('open');sidebar.classList.toggle('open',open);if(open&&!was)window.KITMotion?.menu(sidebar);$('mobile-toggle').setAttribute('aria-expanded',String(open));$('mobile-toggle').setAttribute('aria-label',open?'Закрыть меню':'Открыть меню')}
 // Local, multilingual documentation search; ranked by title/alias before descriptions.

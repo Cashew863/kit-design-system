@@ -30,32 +30,81 @@
  function reveal(el,{y=7,delay=0,duration=230}={}){
    return play(el,[{opacity:.72,translate:'0 '+y+'px'},{opacity:1,translate:'0 0'}],{duration,delay,fill:'backwards'});
  }
- function resetCard(card){
-   ['--kit-tilt-x','--kit-tilt-y','--kit-spot-x','--kit-spot-y','--kit-art-x','--kit-art-y'].forEach(k=>card.style.removeProperty(k));
+ // Only the artwork tilts. The link, text and hit area remain still.
+ function center(surface){
+   surface.style.removeProperty('--aim-x');
+   surface.style.removeProperty('--aim-y');
  }
- reduced.addEventListener('change',()=>{if(reduced.matches){for(const a of active)a.cancel();document.querySelectorAll('.landing-card').forEach(resetCard)}});
- function tilt(card){
-   if(!fine.matches||reduced.matches)return;
-   let pending=0,point=null,inside=false,rect=null;
-   card.addEventListener('pointerenter',e=>{inside=true;rect=card.getBoundingClientRect();});
-   card.addEventListener('pointermove',e=>{
-     if(!inside||e.pointerType!=='mouse'||reduced.matches)return;
-     point=[e.clientX,e.clientY];if(pending)return;
-     pending=requestAnimationFrame(()=>{
-       pending=0;if(!inside||!rect||!point||!card.isConnected)return;
-       const x=Math.max(-1,Math.min(1,(point[0]-rect.left)/rect.width*2-1));
-       const y=Math.max(-1,Math.min(1,(point[1]-rect.top)/rect.height*2-1));
-       card.style.setProperty('--kit-tilt-x',(-y*3.2).toFixed(2)+'deg');
-       card.style.setProperty('--kit-tilt-y',(x*3.2).toFixed(2)+'deg');
-       card.style.setProperty('--kit-spot-x',((x+1)*50).toFixed(1)+'%');
-       card.style.setProperty('--kit-spot-y',((y+1)*50).toFixed(1)+'%');
-       card.style.setProperty('--kit-art-x',(x*5).toFixed(1)+'px');
-       card.style.setProperty('--kit-art-y',(y*5).toFixed(1)+'px');
-     });
+ reduced.addEventListener('change',()=>{
+   if(!reduced.matches)return;
+   for(const a of active)a.cancel();
+   document.querySelectorAll('.landing-visual,.whale-art').forEach(center);
+ });
+ function tilt(target,surface){
+   let pending=0,x,y;
+   const paint=()=>{
+     pending=0;
+     if(!target.isConnected||reduced.matches||!fine.matches)return;
+     const rect=target.getBoundingClientRect();
+     const unit=v=>Math.max(-1,Math.min(1,2*v-1)).toFixed(3);
+     surface.style.setProperty('--aim-x',unit((x-rect.left)/rect.width));
+     surface.style.setProperty('--aim-y',unit((y-rect.top)/rect.height));
+   };
+   target.addEventListener('pointermove',event=>{
+     if(event.pointerType!=='mouse'||!fine.matches||reduced.matches)return;
+     x=event.clientX;y=event.clientY;
+     if(!pending)pending=requestAnimationFrame(paint);
    });
-   const leave=()=>{inside=false;if(pending)cancelAnimationFrame(pending);pending=0;resetCard(card)};
-   card.addEventListener('pointerleave',leave);card.addEventListener('pointercancel',leave);
+   const leave=()=>{cancelAnimationFrame(pending);pending=0;center(surface)};
+   target.addEventListener('pointerleave',leave);
+   target.addEventListener('pointercancel',leave);
  }
+ const swimming=new WeakMap();
+ function beat(el,frames,options){
+   swimming.get(el)?.cancel();
+   swimming.set(el,play(el,frames,options));
+ }
+ function swim(stage,arrival=false){
+   if(!stage||!canAnimate())return;
+   // A wave travels from the face to the back of the stack. Each layer
+   // keeps its resting offset and the pointer's transform during the arc.
+   stage.querySelectorAll('.whale-sheet').forEach((layer,i)=>{
+     const depth=4-i;
+     const frames=arrival?[
+       {translate:(96-depth*23)+'px 32px',rotate:'-12deg',opacity:.12},
+       {translate:'-7px -5px',rotate:'2deg',opacity:1,offset:.68},
+       {translate:'0 0',rotate:'0deg',opacity:1}
+     ]:[
+       {translate:'0 0',rotate:'0deg'},
+       {translate:'-12px 14px',rotate:'-7deg',offset:.31},
+       {translate:'4px -11px',rotate:'4deg',offset:.68},
+       {translate:'0 0',rotate:'0deg'}
+     ];
+     beat(layer,frames,{duration:arrival?650:520,delay:depth*32,fill:'backwards',easing:'cubic-bezier(.26,.66,.26,1)'});
+   });
+   beat(stage.querySelector('.currents'),[
+     {translate:'0 0'},{translate:'-15px 8px',scale:'1.05 .88'},{translate:'0 0',scale:'1'}
+   ],{duration:730});
+   if(!arrival)beat(stage.querySelector('.whale-eye'),[
+     {scale:'1 1'},{scale:'1 .12'},{scale:'1 1'}
+   ],{delay:100,duration:185,easing:'ease-in-out'});
+ }
+ function brand(){
+   const logo=document.querySelector('.brand');
+   const greet=()=>{
+     if(!canAnimate())return;
+     beat(logo.querySelector('.brand-whale'),[
+       {translate:'0 0',rotate:'0deg'},{translate:'0 4px',rotate:'-9deg',offset:.3},
+       {translate:'0 -3px',rotate:'6deg',offset:.67},{translate:'0 0',rotate:'0deg'}
+     ],{duration:480,easing:'ease-in-out'});
+   };
+   logo.addEventListener('pointerenter',e=>{if(fine.matches&&e.pointerType==='mouse')greet()});
+   logo.addEventListener('focus',()=>{if(logo.matches(':focus-visible'))greet()});
+   logo.addEventListener('click',()=>{
+     if(location.hash==='#home')swim(document.querySelector('.palette'),true);
+   });
+ }
+ brand();
  // A header width change affects layout by design: animate only the small
  // shell (not the document). The logo, controls and bottom rule move together.
  function captureShell(next){
@@ -93,8 +142,14 @@
    if(!root)return;
    const cards=root.querySelectorAll('.landing-card');
    if(cards.length){
-     reveal(root.querySelector('.landing-intro'),{y:8,duration:260});
-     cards.forEach((c,i)=>{reveal(c,{y:9,delay:35+i*45,duration:290});tilt(c)});
+     reveal(root.querySelector('.landing-copy'),{y:8,duration:260});
+     const stage=root.querySelector('.palette');
+     tilt(stage.querySelector('.palette-next'),stage.querySelector('.whale-art'));
+     swim(stage,true);
+     cards.forEach((card,i)=>{
+       reveal(card,{y:9,delay:35+i*45,duration:290});
+       tilt(card,card.querySelector('.landing-visual'));
+     });
    }else{
      reveal(root.querySelector('.page-header,.fd-heading'),{y:8,duration:240});
      // Animate only the first visible content block; long catalogs and variants never stagger.
@@ -148,5 +203,5 @@
    if(!b||b.getAttribute('aria-expanded')!=='true')return;
    const list=document.getElementById(b.getAttribute('aria-controls'));if(list)reveal(list,{y:-5,duration:180});
  });
- window.KITMotion={page,captureShell,shell,snapshotPreview,morphPreview,inspector,menu,dialog,theme};
+ window.KITMotion={page,swim,captureShell,shell,snapshotPreview,morphPreview,inspector,menu,dialog,theme};
 })();

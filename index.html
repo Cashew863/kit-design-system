@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<script>try{if(localStorage.getItem("ds-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<link rel="preload" href="fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<script src="theme-init.js?v=1c959be2fbcb"></script>
 <title>КИТ — дизайн-система</title>
 <link rel="icon" type="image/svg+xml" href="brand/favicon.svg?v=c3705d18f7b8">
 <link rel="stylesheet" href="tokens.css?v=8d2b091651b0">
@@ -13,19 +14,24 @@
 <link rel="stylesheet" href="actual-foundations.css?v=a316f5b88adb">
 <link rel="stylesheet" href="component-details.css?v=57b3dbe82fb3">
 <link rel="stylesheet" href="site-themes.css?v=301abd09bbc9">
-<link rel="stylesheet" href="motion.css?v=8a7424c2ace8">
-<script defer src="motion.js?v=6818cfd56ef1"></script>
-<script defer src="figma-icons.js?v=077fc46d4fea"></script>
+<link rel="stylesheet" href="motion.css?v=fee01a5224e9">
+<link rel="stylesheet" href="landing.css?v=3bab75b81dd1">
+<script defer src="motion.js?v=ebcbc9244d27"></script>
 <script defer src="actual-foundations.js?v=9e2893e3d9be"></script>
-<script defer src="components-data.js?v=e7b7d0271555"></script>
-<script defer src="actual-components.js?v=598e91639503"></script>
-<script defer src="app.js?v=3d25e9eecb1c"></script>
+<script defer src="app.js?v=974578c90dc6"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">К содержанию</a>
 <header class="topbar">
   <a class="brand" href="#home" aria-label="КИТ, главная страница">
-    <img class="brand-logo brand-logo-light" src="brand/logo-light.svg?v=17d680fd3715" alt="" width="208" height="64"><img class="brand-logo brand-logo-dark" src="brand/logo-dark.svg?v=f0b31cb8cff7" alt="" width="208" height="64">
+    <svg class="brand-logo" aria-hidden="true" width="208" height="64" viewBox="0 0 208 64">
+      <rect width="64" height="64" rx="17" fill="var(--blue-500)"/>
+      <g class="brand-whale" fill="var(--figma-color-base-white)">
+        <path id="kit-whale" d="M10 29H35C33 22 35 15 39 11C42 18 46 21 49 21C52 21 56 18 59 14C60 25 55 33 47 36C43 47 34 52 23 52C12 52 5 44 5 35C5 31 7 29 10 29Z"/>
+        <circle cx="16" cy="37" r="2.5" fill="var(--blue-500)"/>
+      </g>
+      <g transform="translate(84 10) scale(1)" fill="none" class="brand-type" stroke-width="7.3" stroke-linecap="square" stroke-linejoin="round"><path transform="translate(0 0)" d="M4 4V40M30 4L4 23L31 40"/><path transform="translate(39 0)" d="M4 4V40L30 4V40"/><path transform="translate(80 0)" d="M2 4H32M17 4V40"/></g>
+    </svg>
   </a>
   <div class="top-actions">
     <button class="ds-action ds-outline ds-sm theme-toggle" id="theme-toggle" type="button" aria-label="Включить тёмную тему" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Тёмная тема</span></button>
