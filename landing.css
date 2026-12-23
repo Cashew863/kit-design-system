@@ -126,8 +126,8 @@ body[data-route=home] footer{margin-top:40px}
   .doc-sheet,.visual-doc,.visual-doc span,.sample-aa,.color-strip i,.visual-components span{
     transition:transform var(--motion-art) var(--motion-spring),background-color var(--motion-medium),border-color var(--motion-medium)
   }
-  /* Overshooting z=0 on return reverses the sheets in preserve-3d. */
-  .landing-card:not(:hover,:focus-visible) .motion-doc-art > *{
+  /* Keep overlapping layers in order as they return to the same Z plane. */
+  .landing-card:not(:hover,:focus-visible) :is(.motion-doc-art,.visual-components) > *{
     transition-timing-function:var(--motion-ease)
   }
   .color-strip i{transform-origin:50% 130%}
