@@ -30,7 +30,12 @@
   <div class="top-actions">
     <button class="ds-action ds-outline ds-sm theme-toggle" id="theme-toggle" type="button" aria-label="Включить тёмную тему" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Тёмная тема</span></button>
     <button class="search-trigger ds-action ds-outline ds-sm" id="search-trigger" type="button" aria-label="Поиск в документации">Поиск<span aria-hidden="true"> ⌕</span></button>
-    <a class="external-link ds-action ds-outline" href="https://www.figma.com/design/X7wtdyCqykxlfwDKdm9HkM/?node-id=122-331" target="_blank" rel="noopener noreferrer">Figma <span aria-hidden="true">↗</span></a>
+    <div class="top-external-links" id="top-external-links">
+      <div class="top-external-inner">
+        <a class="external-link ds-action ds-outline ds-sm" href="https://github.com/Cashew863/kit-design-system" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="external-link ds-action ds-outline ds-sm" href="https://www.figma.com/design/X7wtdyCqykxlfwDKdm9HkM/?node-id=122-331" target="_blank" rel="noopener noreferrer">Figma <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
     <button class="icon-btn mobile-toggle" id="mobile-toggle" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Открыть меню"><svg class="mobile-menu-glyph" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><path class="kit-menu-line-top" d="M5 7h14"/><path class="kit-menu-line-mid" d="M5 12h14"/><path class="kit-menu-line-bottom" d="M5 17h14"/></g></svg></button>
   </div>
 </header>
@@ -38,6 +43,10 @@
 <aside class="sidebar" id="sidebar" aria-label="Разделы документации">
   <p class="sidebar-version">Разделы</p>
   <nav id="navigation"></nav>
+  <div class="mobile-resource-links" aria-label="Ссылки на материалы">
+    <a class="ds-action ds-outline ds-sm" href="https://github.com/Cashew863/kit-design-system" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    <a class="ds-action ds-outline ds-sm" href="https://www.figma.com/design/X7wtdyCqykxlfwDKdm9HkM/?node-id=122-331" target="_blank" rel="noopener noreferrer">Figma ↗</a>
+  </div>
 </aside>
 <main id="main" tabindex="-1">
   <div id="content" class="content"></div>

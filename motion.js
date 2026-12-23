@@ -6,6 +6,18 @@
  const ease='cubic-bezier(.2,.75,.25,1)';
  const spring='cubic-bezier(.18,.88,.32,1.12)';
  const active=new Set();
+ const compact=matchMedia('(max-width: 768px)');
+ let headerAnimation=null,linkAnimation=null;
+ function setLinkAvailability(route){
+   const links=document.getElementById('top-external-links');if(!links)return;
+   links.inert=route==='home'||compact.matches;
+   links.setAttribute('aria-hidden',String(links.inert));
+ }
+ compact.addEventListener('change',()=>{
+   headerAnimation?.cancel();linkAnimation?.cancel();
+   document.getElementById('top-external-links')?.classList.remove('kit-shell-tween');
+   setLinkAvailability(document.body?.dataset.route);
+ });
  let lastInspector=new WeakMap();
  const canAnimate=()=>!reduced.matches&&typeof Element.prototype.animate==='function';
  function play(el,frames,options={}){
@@ -43,6 +55,39 @@
    });
    const leave=()=>{inside=false;if(pending)cancelAnimationFrame(pending);pending=0;resetCard(card)};
    card.addEventListener('pointerleave',leave);card.addEventListener('pointercancel',leave);
+ }
+ // A header width change affects layout by design: animate only the small
+ // shell (not the document). The logo, controls and bottom rule move together.
+ function captureShell(next){
+   const route=document.body.dataset.route;
+   if(!route||route===next||(route==='home')===(next==='home')||!canAnimate()||compact.matches)return null;
+   const header=document.querySelector('.topbar'),links=document.getElementById('top-external-links');
+   if(!header||!links)return null;
+   const ls=getComputedStyle(links);
+   const result={route,width:header.getBoundingClientRect().width,linkWidth:links.getBoundingClientRect().width,
+     opacity:Number(ls.opacity),margin:parseFloat(ls.marginLeft)||0};
+   headerAnimation?.cancel();linkAnimation?.cancel();links.classList.remove('kit-shell-tween');
+   return result;
+ }
+ function shell(before,route){
+   setLinkAvailability(route);
+   if(!before||!canAnimate()||compact.matches)return;
+   const header=document.querySelector('.topbar'),links=document.getElementById('top-external-links'),ls=getComputedStyle(links);
+   const width=header.getBoundingClientRect().width,linkWidth=links.getBoundingClientRect().width;
+   const targetOpacity=Number(ls.opacity),margin=parseFloat(ls.marginLeft)||0,options={duration:320,easing:ease};
+   if(Math.abs(width-before.width)>1)headerAnimation=play(header,[{maxWidth:before.width+'px'},{maxWidth:width+'px'}],options);
+   if(Math.abs(linkWidth-before.linkWidth)>1||Math.abs(targetOpacity-before.opacity)>.01){
+     links.classList.add('kit-shell-tween');
+     const a=linkAnimation=play(links,[
+       {maxWidth:before.linkWidth+'px',marginLeft:before.margin+'px',opacity:before.opacity,visibility:'visible'},
+       {maxWidth:linkWidth+'px',marginLeft:margin+'px',opacity:targetOpacity,visibility:'visible'}
+     ],options);
+     const clean=()=>{if(linkAnimation===a)links.classList.remove('kit-shell-tween')};
+     a?.finished.then(clean,clean);
+   }
+   if(before.route==='home'&&route!=='home'){
+     play(document.getElementById('sidebar'),[{opacity:.15,translate:'-10px 0'},{opacity:1,translate:'0 0'}],{duration:260,easing:ease});
+   }
  }
  function page(root){
    if(!root)return;
@@ -103,5 +148,5 @@
    if(!b||b.getAttribute('aria-expanded')!=='true')return;
    const list=document.getElementById(b.getAttribute('aria-controls'));if(list)reveal(list,{y:-5,duration:180});
  });
- window.KITMotion={page,snapshotPreview,morphPreview,inspector,menu,dialog,theme};
+ window.KITMotion={page,captureShell,shell,snapshotPreview,morphPreview,inspector,menu,dialog,theme};
 })();

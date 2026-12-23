@@ -124,3 +124,35 @@ body,.topbar,.landing-card,.resource-card,.wide-resource,.agent-card,.fg-playgro
  .motion-doc-back{transform:translate(11px,2px) rotate(8deg)}
  :where(.ds-action,.icon-btn,.reset,.copy-code,.fd-button,.fg-number button,.fg-multi-open,.fg-action-button,.fg-button[data-live]):active:not(:disabled),.fg-option:active span{transform:none!important}
 }
+
+/* Route-dependent header proportions remain intact. The shell's numeric
+   widths are interpolated by motion.js, so logo and rule move together. */
+.topbar{gap:12px}
+.top-actions{gap:0}
+.top-actions #search-trigger{margin-left:8px}
+.top-external-links{
+  flex:0 1 auto;min-width:0;max-width:260px;margin-left:8px;
+  opacity:1;visibility:visible;
+}
+.top-external-inner{display:flex;align-items:center;gap:8px;width:max-content}
+body[data-route=home] .top-actions>.top-external-links{
+  display:block;max-width:0;margin-left:0;opacity:0;visibility:hidden;overflow:clip;pointer-events:none;
+}
+.top-external-links.kit-shell-tween{display:block!important;overflow:clip}
+.top-external-links .external-link.ds-action{min-height:40px;border-radius:12px}
+.mobile-resource-links{display:none}
+.landing-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;flex-shrink:0}
+.resource-grid-with-git{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1100px){.resource-grid-with-git{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:768px){
+  .top-actions #search-trigger{margin-left:6px}
+  .top-actions .mobile-toggle{margin-left:6px}
+  .top-actions>.top-external-links,body[data-route=home] .top-actions>.top-external-links,
+  .top-actions>.top-external-links.kit-shell-tween{display:none!important}
+  .mobile-resource-links{display:flex;flex-wrap:wrap;gap:8px;padding:12px 0 0;margin-top:12px;border-top:1px solid var(--line)}
+  .resource-grid-with-git{grid-template-columns:1fr}
+}
+@media(max-width:390px){
+  .topbar{gap:8px}
+  .top-actions #search-trigger,.top-actions .mobile-toggle{margin-left:4px}
+}
