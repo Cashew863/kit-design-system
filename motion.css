@@ -21,10 +21,11 @@ body,.topbar,.landing-card,.resource-card,.wide-resource,.agent-card,.fg-playgro
 .nav-group a[aria-current=page]{box-shadow:inset 2px 0 var(--pink,var(--figma-color-pink-500))}
 :where(.ds-action,.icon-btn,.reset,.copy-code,.fd-button,.fg-number button,.fg-multi-open,.fg-action-button,.fg-button[data-live]):active:not(:disabled){transform:scale(.97)}
 .fg-option:active span{transform:scale(.97)}
-.mobile-menu-glyph path{transform-origin:12px 12px;transition:transform var(--motion-medium) var(--motion-ease),opacity var(--motion-fast)}
-.mobile-toggle[aria-expanded=true] .kit-menu-line-top{transform:translateY(5px) rotate(45deg)}
-.mobile-toggle[aria-expanded=true] .kit-menu-line-mid{opacity:0}
-.mobile-toggle[aria-expanded=true] .kit-menu-line-bottom{transform:translateY(-5px) rotate(-45deg)}
+/* Two centered SVG silhouettes; opacity only avoids offset/uneven diagonal lines. */
+.mobile-menu-glyph path{transition:opacity var(--motion-fast) var(--motion-ease)}
+.kit-menu-cross{opacity:0}
+.mobile-toggle[aria-expanded=true] .kit-menu-burger{opacity:0}
+.mobile-toggle[aria-expanded=true] .kit-menu-cross{opacity:1}
 /* Decorative art responds to attention, not to a continuous timer. */
 .landing-card{
   position:relative;
