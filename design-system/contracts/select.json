@@ -1,0 +1,361 @@
+{
+  "snapshot": "2026-12-22T22:09:17.525Z",
+  "group": "select",
+  "purpose": "Выбор одного значения",
+  "sets": [
+    {
+      "group": "select",
+      "id": "158:22986",
+      "name": "select",
+      "theme": "light",
+      "kind": "set",
+      "path": [
+        "Design system 2.0",
+        "Select",
+        "select"
+      ],
+      "definitions": {
+        "Label#158:983": {
+          "type": "TEXT",
+          "defaultValue": "Город"
+        },
+        "Value#158:989": {
+          "type": "TEXT",
+          "defaultValue": "Выберите город"
+        },
+        "Hint#158:995": {
+          "type": "TEXT",
+          "defaultValue": "Начните вводить, чтобы найти"
+        },
+        "Show label#158:1001": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Show hint#158:1007": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Required#158:1013": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover",
+            "focused",
+            "error",
+            "disabled"
+          ]
+        }
+      },
+      "variantCount": 5,
+      "variants": [
+        {
+          "id": "158:22916",
+          "name": "State=default",
+          "properties": {
+            "State": "default"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 100,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "158:22930",
+          "name": "State=hover",
+          "properties": {
+            "State": "hover"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 100,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "158:22944",
+          "name": "State=focused",
+          "properties": {
+            "State": "focused"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 100,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "158:22958",
+          "name": "State=error",
+          "properties": {
+            "State": "error"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 100,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "158:22972",
+          "name": "State=disabled",
+          "properties": {
+            "State": "disabled"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 100,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        }
+      ]
+    },
+    {
+      "group": "select",
+      "id": "191:1508",
+      "name": "select",
+      "theme": "dark",
+      "kind": "set",
+      "path": [
+        "Design system 2.0",
+        "Select · Dark",
+        "select"
+      ],
+      "definitions": {
+        "Label#158:983": {
+          "type": "TEXT",
+          "defaultValue": "Город"
+        },
+        "Value#158:989": {
+          "type": "TEXT",
+          "defaultValue": "Выберите город"
+        },
+        "Hint#158:995": {
+          "type": "TEXT",
+          "defaultValue": "Начните вводить, чтобы найти"
+        },
+        "Show label#158:1001": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Show hint#158:1007": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Required#158:1013": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover",
+            "focused",
+            "error",
+            "disabled"
+          ]
+        }
+      },
+      "variantCount": 5,
+      "variants": [
+        {
+          "id": "191:1509",
+          "name": "State=default",
+          "properties": {
+            "State": "default"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 100,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "191:1519",
+          "name": "State=hover",
+          "properties": {
+            "State": "hover"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 100,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "191:1529",
+          "name": "State=focused",
+          "properties": {
+            "State": "focused"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 100,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "191:1539",
+          "name": "State=error",
+          "properties": {
+            "State": "error"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 100,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "191:1549",
+          "name": "State=disabled",
+          "properties": {
+            "State": "disabled"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 100,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        }
+      ]
+    }
+  ]
+}

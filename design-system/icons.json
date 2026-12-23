@@ -1,0 +1,7376 @@
+{
+  "snapshot": "2026-12-22T22:09:17.525Z",
+  "icons": [
+    {
+      "id": "56:3682",
+      "name": "Add_round_fill_light",
+      "group": "Add",
+      "groupId": "151:13467",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3707",
+      "name": "Add_round",
+      "group": "Add",
+      "groupId": "151:13467",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3692",
+      "name": "Add_light",
+      "group": "Add",
+      "groupId": "151:13467",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3730",
+      "name": "Add",
+      "group": "Add",
+      "groupId": "151:13467",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3702",
+      "name": "Add_ring_fill_light",
+      "group": "Add",
+      "groupId": "151:13467",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3785",
+      "name": "Add_ring",
+      "group": "Add",
+      "groupId": "151:13467",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3765",
+      "name": "Add_square_fill_light",
+      "group": "Add",
+      "groupId": "151:13467",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3757",
+      "name": "Add_square",
+      "group": "Add",
+      "groupId": "151:13467",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5037",
+      "name": "Folder",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4644",
+      "name": "Folder",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5044",
+      "name": "Folder_line",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4646",
+      "name": "Folder_line",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5056",
+      "name": "folder-file-01",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4649",
+      "name": "folder-file-01",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4888",
+      "name": "folder-file-02",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4909",
+      "name": "folder-file-02",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5069",
+      "name": "Folder_del",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4705",
+      "name": "Folder_del",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5086",
+      "name": "folder-add",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4734",
+      "name": "folder-add",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5011",
+      "name": "folder-send",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4713",
+      "name": "folder-send",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5023",
+      "name": "folder-up",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4863",
+      "name": "folder-up",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4716",
+      "name": "Folder_check",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4708",
+      "name": "Folder_search",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4652",
+      "name": "Folder_copy",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4659",
+      "name": "Folder_dublicate",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4805",
+      "name": "Folders_group",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4829",
+      "name": "Folders_line",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4755",
+      "name": "Folder_open",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4764",
+      "name": "Folder_open_alt",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4562",
+      "name": "Folder_alt",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4588",
+      "name": "Folders",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4627",
+      "name": "paper_clip",
+      "group": "Folders",
+      "groupId": "151:13478",
+      "width": 24,
+      "height": 24.210525512695312,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6097",
+      "name": "Check_fill",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6109",
+      "name": "Check_ring",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6101",
+      "name": "Check_round_fill",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6121",
+      "name": "check_ring_round",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6105",
+      "name": "Done_ring_round_fill",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6135",
+      "name": "Done_ring_round",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6151",
+      "name": "Done_fill",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6149",
+      "name": "Done",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6163",
+      "name": "Done_round_fill",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6161",
+      "name": "Done_round",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6178",
+      "name": "Done_all_round_fill",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6173",
+      "name": "Done_all_round",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6203",
+      "name": "Done_all_alt_round_fill",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 23.999998092651367,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6198",
+      "name": "Done_all_alt_round",
+      "group": "Check & Done",
+      "groupId": "151:13535",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6828",
+      "name": "View_fill",
+      "group": "View",
+      "groupId": "151:13566",
+      "width": 23.63603973388672,
+      "height": 23.63603973388672,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6825",
+      "name": "View",
+      "group": "View",
+      "groupId": "151:13566",
+      "width": 23.63603973388672,
+      "height": 23.63603973388672,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6868",
+      "name": "View_alt_fill",
+      "group": "View",
+      "groupId": "151:13566",
+      "width": 23.63603973388672,
+      "height": 23.63603973388672,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6865",
+      "name": "View_alt",
+      "group": "View",
+      "groupId": "151:13566",
+      "width": 23.63603973388672,
+      "height": 23.63603973388672,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6888",
+      "name": "View_hide_fill",
+      "group": "View",
+      "groupId": "151:13566",
+      "width": 23.63603973388672,
+      "height": 23.63603973388672,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6880",
+      "name": "View_hide",
+      "group": "View",
+      "groupId": "151:13566",
+      "width": 23.63603973388672,
+      "height": 23.63603973388672,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6852",
+      "name": "View_alt_fill",
+      "group": "View",
+      "groupId": "151:13566",
+      "width": 23.63603973388672,
+      "height": 23.63603973388672,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6848",
+      "name": "View_alt",
+      "group": "View",
+      "groupId": "151:13566",
+      "width": 23.63603973388672,
+      "height": 23.63603973388672,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6924",
+      "name": "View_horizont_fill",
+      "group": "View",
+      "groupId": "151:13566",
+      "width": 23.636037826538086,
+      "height": 23.63603973388672,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6933",
+      "name": "View_horizont",
+      "group": "View",
+      "groupId": "151:13566",
+      "width": 23.63603973388672,
+      "height": 23.63603973388672,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7454",
+      "name": "Message_fill",
+      "group": "Messages",
+      "groupId": "151:13589",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7393",
+      "name": "Message",
+      "group": "Messages",
+      "groupId": "151:13589",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7458",
+      "name": "Message_alt_fill",
+      "group": "Messages",
+      "groupId": "151:13589",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7396",
+      "name": "Message_alt",
+      "group": "Messages",
+      "groupId": "151:13589",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7462",
+      "name": "Message_open_fill",
+      "group": "Messages",
+      "groupId": "151:13589",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7399",
+      "name": "Message_open",
+      "group": "Messages",
+      "groupId": "151:13589",
+      "width": 24.000001907348633,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7466",
+      "name": "Send_fill",
+      "group": "Messages",
+      "groupId": "151:13589",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7402",
+      "name": "Send",
+      "group": "Messages",
+      "groupId": "151:13589",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7470",
+      "name": "Send_hor_fill",
+      "group": "Messages",
+      "groupId": "151:13589",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7405",
+      "name": "Send_hor",
+      "group": "Messages",
+      "groupId": "151:13589",
+      "width": 24.000001907348633,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7474",
+      "name": "Phone_fill",
+      "group": "Messages",
+      "groupId": "151:13589",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7472",
+      "name": "Phone",
+      "group": "Messages",
+      "groupId": "151:13589",
+      "width": 24.000001907348633,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8287",
+      "name": "Alarmclock_fill",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8293",
+      "name": "Alarmclock",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8303",
+      "name": "Clock_fill",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8298",
+      "name": "Clock",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8253",
+      "name": "Time_fill",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8399",
+      "name": "Time",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8271",
+      "name": "Time_atack_fill",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8409",
+      "name": "Time_atack",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8280",
+      "name": "Tumer_fill",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8412",
+      "name": "Tumer",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8264",
+      "name": "Time_progress_fill",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8402",
+      "name": "Time_progress",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8421",
+      "name": "Jump_time_fill",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8417",
+      "name": "Jump_time",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8334",
+      "name": "Time_sleep_fill",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8319",
+      "name": "Time_sleep",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8350",
+      "name": "Time_del_fill",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8345",
+      "name": "Time_del_light",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8365",
+      "name": "Hourglass_fill",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8362",
+      "name": "Hourglass",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8381",
+      "name": "Hhourglass_move_light_fill",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8376",
+      "name": "Hhourglass_move_light",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8486",
+      "name": "Watch_fill",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 23.999998092651367,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8479",
+      "name": "Watch",
+      "group": "Time",
+      "groupId": "151:13616",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8824",
+      "name": "Sort",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8770",
+      "name": "Filter",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8790",
+      "name": "Filter_alt",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8804",
+      "name": "Filter_big",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8814",
+      "name": "Filter_big_alt",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8892",
+      "name": "darhboard",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8882",
+      "name": "darhboard_alt",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8908",
+      "name": "Stat",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8864",
+      "name": "Widget",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8874",
+      "name": "Widget_alt",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8902",
+      "name": "Menu",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8750",
+      "name": "Status",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8760",
+      "name": "Status_list",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8832",
+      "name": "Menu",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8840",
+      "name": "Setting_vert",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8836",
+      "name": "Meatballs_menu",
+      "group": "Filters & Sort",
+      "groupId": "151:13643",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16513",
+      "name": "Book_fill",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16206",
+      "name": "Book",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16518",
+      "name": "Book_check_fill",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16229",
+      "name": "Book_check",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16510",
+      "name": "Book_open_fill",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16219",
+      "name": "Book_open",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16499",
+      "name": "Book_open_alt_fill",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16491",
+      "name": "Book_open_alt",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16523",
+      "name": "Mortarboard_fill",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16263",
+      "name": "Mortarboard",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16271",
+      "name": "Mortarboard_alt",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16280",
+      "name": "Mortarboard_alt_2",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16296",
+      "name": "Atom_fill",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16311",
+      "name": "Atom",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16320",
+      "name": "Atom_alt",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 23.999998092651367,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16337",
+      "name": "Chemistry ",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16363",
+      "name": "Flask_fill",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16357",
+      "name": "Flask",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16375",
+      "name": "Flask_alt",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16401",
+      "name": "Molecule_fill",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16391",
+      "name": "Molecule",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16414",
+      "name": "Glasses",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16422",
+      "name": "Root",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16432",
+      "name": "Sertificate",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16445",
+      "name": "Roll",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16460",
+      "name": "Roll_alt",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16471",
+      "name": "Tie",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16484",
+      "name": "Covert_fill",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16479",
+      "name": "Covert",
+      "group": "Education",
+      "groupId": "151:13662",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15572",
+      "name": "Star_fill",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15435",
+      "name": "Star",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15566",
+      "name": "Favorite_fill",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15430",
+      "name": "Favorite",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15568",
+      "name": "Broken_heart_fill",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15432",
+      "name": "Broken_heart",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15574",
+      "name": "Bookmark_fill",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15437",
+      "name": "Bookmark",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15576",
+      "name": "Flag_fill",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15439",
+      "name": "Flag",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15578",
+      "name": "Flag_alt_fill",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15441",
+      "name": "Flag_alt",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15560",
+      "name": "Flag_finish_fill",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15419",
+      "name": "Flag_finish",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15471",
+      "name": "Flag_finish",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15469",
+      "name": "Flag_finish_alt",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15562",
+      "name": "Lable_fill",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 23.999998092651367,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15427",
+      "name": "Lable",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15557",
+      "name": "Pin_fill",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15412",
+      "name": "Pin",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15553",
+      "name": "Pined_fill",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15415",
+      "name": "Pined",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15547",
+      "name": "Dimond_fill",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15408",
+      "name": "Dimond",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24.000001907348633,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15549",
+      "name": "Dimond_alt_fill",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15410",
+      "name": "Dimond_alt",
+      "group": "Stars & Flags",
+      "groupId": "151:13694",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14926",
+      "name": "Cloud_fill",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15183",
+      "name": "Cloud",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15037",
+      "name": "Moon_fill",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15067",
+      "name": "Moon",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15050",
+      "name": "Moon_alt_fill",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15058",
+      "name": "Moon_alt",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14973",
+      "name": "Sunlight_fill",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15126",
+      "name": "Sunlight",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14993",
+      "name": "Sun_fill",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15106",
+      "name": "Sun",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15003",
+      "name": "Sun_fill",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15090",
+      "name": "Sun",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14944",
+      "name": "Rain_fill",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15160",
+      "name": "Rain",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14914",
+      "name": "Temperature_fill",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15194",
+      "name": "Temperature",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15025",
+      "name": "Winter_fill",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15077",
+      "name": "Winter",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14960",
+      "name": "Storm_fill",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15144",
+      "name": "Storm",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14935",
+      "name": "Cloud_alt_fill",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15173",
+      "name": "Cloud_alt",
+      "group": "Weather",
+      "groupId": "151:13723",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13669",
+      "name": "Transfer_left",
+      "group": "Transfer",
+      "groupId": "151:13748",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13665",
+      "name": "Transfer_right",
+      "group": "Transfer",
+      "groupId": "151:13748",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13667",
+      "name": "Transfer_top",
+      "group": "Transfer",
+      "groupId": "151:13748",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13671",
+      "name": "Transfer_down",
+      "group": "Transfer",
+      "groupId": "151:13748",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13741",
+      "name": "Arrow_left_long",
+      "group": "Arrows long",
+      "groupId": "151:13755",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13744",
+      "name": "Arrow_right_long",
+      "group": "Arrows long",
+      "groupId": "151:13755",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13747",
+      "name": "Arrow_top_long",
+      "group": "Arrows long",
+      "groupId": "151:13755",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13750",
+      "name": "Arrow_down_long",
+      "group": "Arrows long",
+      "groupId": "151:13755",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15726",
+      "name": "link_alt",
+      "group": "Scan & Link",
+      "groupId": "151:13762",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15629",
+      "name": "Scan",
+      "group": "Scan & Link",
+      "groupId": "151:13762",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15643",
+      "name": "Scan_alt",
+      "group": "Scan & Link",
+      "groupId": "151:13762",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15655",
+      "name": "Scan_alt_2",
+      "group": "Scan & Link",
+      "groupId": "151:13762",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15752",
+      "name": "E-mail",
+      "group": "Scan & Link",
+      "groupId": "151:13762",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15846",
+      "name": "group_share",
+      "group": "Scan & Link",
+      "groupId": "151:13762",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15671",
+      "name": "Frame",
+      "group": "Scan & Link",
+      "groupId": "151:13762",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15581",
+      "name": "Widget_add",
+      "group": "Scan & Link",
+      "groupId": "151:13762",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15593",
+      "name": "Widget",
+      "group": "Scan & Link",
+      "groupId": "151:13762",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15619",
+      "name": "Widget_alt",
+      "group": "Scan & Link",
+      "groupId": "151:13762",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15603",
+      "name": "Table",
+      "group": "Scan & Link",
+      "groupId": "151:13762",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13535",
+      "name": "Expand_left_double",
+      "group": "Expand double",
+      "groupId": "151:13776",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13609",
+      "name": "Expand_left_stop",
+      "group": "Expand double",
+      "groupId": "151:13776",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13538",
+      "name": "Expand_right_double",
+      "group": "Expand double",
+      "groupId": "151:13776",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13612",
+      "name": "Expand_right_stop",
+      "group": "Expand double",
+      "groupId": "151:13776",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13529",
+      "name": "Expand_up_double",
+      "group": "Expand double",
+      "groupId": "151:13776",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13615",
+      "name": "Expand_top_stop",
+      "group": "Expand double",
+      "groupId": "151:13776",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13532",
+      "name": "Expand_down_double",
+      "group": "Expand double",
+      "groupId": "151:13776",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13618",
+      "name": "Expand_down_stop",
+      "group": "Expand double",
+      "groupId": "151:13776",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13781",
+      "name": "Arrow_drop_left",
+      "group": "Arrow drop",
+      "groupId": "151:13787",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13783",
+      "name": "Arrow_drop_right",
+      "group": "Arrow drop",
+      "groupId": "151:13787",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13785",
+      "name": "Arrow_drop_up",
+      "group": "Arrow drop",
+      "groupId": "151:13787",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13787",
+      "name": "Arrow_drop_down_big",
+      "group": "Arrow drop",
+      "groupId": "151:13787",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3847",
+      "name": "Close_round_fill_light",
+      "group": "Close & Delete",
+      "groupId": "151:13795",
+      "width": 24,
+      "height": 23.799999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3872",
+      "name": "Close_round",
+      "group": "Close & Delete",
+      "groupId": "151:13795",
+      "width": 24,
+      "height": 23.799999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3857",
+      "name": "Close_square_fill_light",
+      "group": "Close & Delete",
+      "groupId": "151:13795",
+      "width": 24,
+      "height": 23.799999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3883",
+      "name": "Close_square",
+      "group": "Close & Delete",
+      "groupId": "151:13795",
+      "width": 24,
+      "height": 23.799999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3867",
+      "name": "Dell_fill_light",
+      "group": "Close & Delete",
+      "groupId": "151:13795",
+      "width": 24,
+      "height": 23.799999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3894",
+      "name": "Dell",
+      "group": "Close & Delete",
+      "groupId": "151:13795",
+      "width": 24,
+      "height": 23.799999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3982",
+      "name": "dell_square_fill_light",
+      "group": "Close & Delete",
+      "groupId": "151:13795",
+      "width": 24,
+      "height": 23.799999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3974",
+      "name": "dell_square",
+      "group": "Close & Delete",
+      "groupId": "151:13795",
+      "width": 24,
+      "height": 23.799999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3924",
+      "name": "close_ring_fill_light",
+      "group": "Close & Delete",
+      "groupId": "151:13795",
+      "width": 24,
+      "height": 23.799999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:3929",
+      "name": "close_ring",
+      "group": "Close & Delete",
+      "groupId": "151:13795",
+      "width": 24,
+      "height": 23.799999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4540",
+      "name": "Phone",
+      "group": "Phone",
+      "groupId": "151:13808",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4510",
+      "name": "Phone",
+      "group": "Phone",
+      "groupId": "151:13808",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5330",
+      "name": "Date_range_fill",
+      "group": "Date & Calendar",
+      "groupId": "151:13815",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5345",
+      "name": "Date_range",
+      "group": "Date & Calendar",
+      "groupId": "151:13815",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5318",
+      "name": "Date_fill",
+      "group": "Date & Calendar",
+      "groupId": "151:13815",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5354",
+      "name": "Date_today",
+      "group": "Date & Calendar",
+      "groupId": "151:13815",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5323",
+      "name": "Calendar_fill",
+      "group": "Date & Calendar",
+      "groupId": "151:13815",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5359",
+      "name": "Calendar",
+      "group": "Date & Calendar",
+      "groupId": "151:13815",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5449",
+      "name": "Calendar_add_fill",
+      "group": "Date & Calendar",
+      "groupId": "151:13815",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5442",
+      "name": "Calendar_add",
+      "group": "Date & Calendar",
+      "groupId": "151:13815",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5916",
+      "name": "File_fill",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5887",
+      "name": "File",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5920",
+      "name": "File_dock_fill",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5890",
+      "name": "File_dock",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5927",
+      "name": "Blank_fill",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5910",
+      "name": "Blank",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5931",
+      "name": "Blank_alt_fill",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5913",
+      "name": "Blank_alt",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5902",
+      "name": "File_dock_add_fill",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5895",
+      "name": "File_dock_add",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5995",
+      "name": "File_dock_search_fill",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5935",
+      "name": "File_dock_search",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5948",
+      "name": "Load_list_fill",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5943",
+      "name": "Load_list",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5989",
+      "name": "Load_list_alt_fill",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5983",
+      "name": "Load_list_alt",
+      "group": "Files",
+      "groupId": "151:13834",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6970",
+      "name": "Load_circle_fill",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6980",
+      "name": "Load_circle",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6975",
+      "name": "Download_circle_fill",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6983",
+      "name": "Download_circle",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6989",
+      "name": "Import_fill",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6986",
+      "name": "Import",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6996",
+      "name": "Export_fill",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6993",
+      "name": "Export",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7009",
+      "name": "Upload_fill",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7001",
+      "name": "Upload",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7025",
+      "name": "Download_fill",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7017",
+      "name": "Download",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7135",
+      "name": "Progress_duotone_line",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7096",
+      "name": "Progress",
+      "group": "Load & Download",
+      "groupId": "151:13869",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7488",
+      "name": "Remove_fill",
+      "group": "Remove & Cancel",
+      "groupId": "151:13900",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7497",
+      "name": "Remove",
+      "group": "Remove & Cancel",
+      "groupId": "151:13900",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7492",
+      "name": "Cancel_fill",
+      "group": "Remove & Cancel",
+      "groupId": "151:13900",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7509",
+      "name": "Cancel",
+      "group": "Remove & Cancel",
+      "groupId": "151:13900",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8112",
+      "name": "User_fill",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7800",
+      "name": "User",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8086",
+      "name": "User_alt_fill",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8080",
+      "name": "User_alt",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7960",
+      "name": "Group_fill",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7949",
+      "name": "Group",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8069",
+      "name": "group_add_fill",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8059",
+      "name": "group_add",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8012",
+      "name": "Group_scan",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7851",
+      "name": "User_scan_fill",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7857",
+      "name": "User_scan",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8115",
+      "name": "User_box_fill",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7803",
+      "name": "User_box",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8121",
+      "name": "User_circle",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7807",
+      "name": "User_cicrle",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8105",
+      "name": "User_fill_add",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7793",
+      "name": "User_add",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8100",
+      "name": "User_add_alt_fill",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7788",
+      "name": "User_add_alt",
+      "group": "Users",
+      "groupId": "151:13911",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9085",
+      "name": "Home_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9046",
+      "name": "Home",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9078",
+      "name": "Shop",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9060",
+      "name": "Shop",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9372",
+      "name": "Ticket_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9290",
+      "name": "Ticket",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9310",
+      "name": "Ticket_use_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9337",
+      "name": "Ticket_use",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9360",
+      "name": "Ticket_alt_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9355",
+      "name": "Ticket_alt",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9285",
+      "name": "Bag_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9250",
+      "name": "Bag",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9282",
+      "name": "Bag_alt_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9270",
+      "name": "Bag_alt",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9218",
+      "name": "Trash",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9198",
+      "name": "Trash",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9245",
+      "name": "Basket_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9224",
+      "name": "Basket",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9129",
+      "name": "Basket_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9123",
+      "name": "Basket",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9156",
+      "name": "Basket_alt_2_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9150",
+      "name": "Basket_alt",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9186",
+      "name": "Basket_alt_3_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9180",
+      "name": "Basket_alt_3",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8982",
+      "name": "GIft_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8945",
+      "name": "GIft",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9019",
+      "name": "gift_alt_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9013",
+      "name": "gift_alt",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8958",
+      "name": "Boxes_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8951",
+      "name": "Boxes",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8917",
+      "name": "del_alt_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8921",
+      "name": "del_alt",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9421",
+      "name": "Credit card_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9376",
+      "name": "Credit card",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9437",
+      "name": "Wallet_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9425",
+      "name": "Wallet",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9457",
+      "name": "Wallet_alt_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9441",
+      "name": "Wallet_alt",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9089",
+      "name": "Filter_alt_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9096",
+      "name": "Filter_alt",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9042",
+      "name": "News_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8935",
+      "name": "News",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9415",
+      "name": "Money_fill",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:9397",
+      "name": "Money",
+      "group": "Shop",
+      "groupId": "151:13941",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13512",
+      "name": "Desk_fill",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13422",
+      "name": "Desk",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13520",
+      "name": "Desk_alt_fill",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13440",
+      "name": "Desk_alt",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13494",
+      "name": "Paper_fill",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13322",
+      "name": "Paper",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13344",
+      "name": "Paper_alt_fill",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13470",
+      "name": "Paper_alt",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13500",
+      "name": "notebook_fill",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13382",
+      "name": "notebook",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13508",
+      "name": "Order_fill",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13402",
+      "name": "Order",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13318",
+      "name": "Form_fill",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13296",
+      "name": "Form",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13356",
+      "name": "Print_fill",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13376",
+      "name": "Print",
+      "group": "Workspace",
+      "groupId": "151:13988",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13798",
+      "name": "Sort_arrow",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13820",
+      "name": "Sort list",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13804",
+      "name": "Sort list_alt",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13866",
+      "name": "Sort_alfa",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13874",
+      "name": "Sort_random",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13832",
+      "name": "Sort_down",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13844",
+      "name": "Sort_up",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13850",
+      "name": "Sort_up_alt",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13884",
+      "name": "Transger",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13890",
+      "name": "Horizontal_top_right_main",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13893",
+      "name": "Horizontal_top_left_main",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13920",
+      "name": "Horizontal_down_left_main",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13923",
+      "name": "Horizontal_down_right_main",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13896",
+      "name": "Horizontal_switch",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13929",
+      "name": "Fluid",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13926",
+      "name": "Collapse",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13899",
+      "name": "Vertical_switch",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13902",
+      "name": "Vertical_switch_alt",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13905",
+      "name": "Vertical_switch_long",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13953",
+      "name": "Resize_down_right",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13960",
+      "name": "Move",
+      "group": "Sorting",
+      "groupId": "151:14007",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14315",
+      "name": "Calories",
+      "group": "Nutrition",
+      "groupId": "151:14031",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14321",
+      "name": "Fat",
+      "group": "Nutrition",
+      "groupId": "151:14031",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14337",
+      "name": "Carbs",
+      "group": "Nutrition",
+      "groupId": "151:14031",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14347",
+      "name": "Water",
+      "group": "Nutrition",
+      "groupId": "151:14031",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14353",
+      "name": "Protein",
+      "group": "Nutrition",
+      "groupId": "151:14031",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14302",
+      "name": "Trophy",
+      "group": "Nutrition",
+      "groupId": "151:14031",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13725",
+      "name": "Arrow_left",
+      "group": "Arrows",
+      "groupId": "151:14040",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13727",
+      "name": "Arrow_right",
+      "group": "Arrows",
+      "groupId": "151:14040",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13729",
+      "name": "Arrow_top",
+      "group": "Arrows",
+      "groupId": "151:14040",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13731",
+      "name": "Arrow_down",
+      "group": "Arrows",
+      "groupId": "151:14040",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13565",
+      "name": "Download",
+      "group": "Arrows & Load",
+      "groupId": "151:14047",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13568",
+      "name": "Upload",
+      "group": "Arrows & Load",
+      "groupId": "151:14047",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13553",
+      "name": "Arrow_right_stop",
+      "group": "Arrows & Load",
+      "groupId": "151:14047",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13556",
+      "name": "Arrow_left_stop",
+      "group": "Arrows & Load",
+      "groupId": "151:14047",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15740",
+      "name": "Copy",
+      "group": "Copy",
+      "groupId": "151:14054",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15746",
+      "name": "Copy_alt",
+      "group": "Copy",
+      "groupId": "151:14054",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15814",
+      "name": "Code",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15820",
+      "name": "remote",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15826",
+      "name": "array",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15832",
+      "name": "json",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15838",
+      "name": "Rename",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15760",
+      "name": "Color_Mode",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15766",
+      "name": "Database",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15776",
+      "name": "Structure",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15796",
+      "name": "Percent",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15800",
+      "name": "Pen",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15780",
+      "name": "On",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15786",
+      "name": "Off",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15615",
+      "name": "terminal",
+      "group": "Code",
+      "groupId": "151:14059",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13651",
+      "name": "Transfer_long_left",
+      "group": "Transfer long",
+      "groupId": "151:14075",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13649",
+      "name": "Transfer_long_right",
+      "group": "Transfer long",
+      "groupId": "151:14075",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13653",
+      "name": "Transfer_long_top",
+      "group": "Transfer long",
+      "groupId": "151:14075",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13655",
+      "name": "Transfer_long_down",
+      "group": "Transfer long",
+      "groupId": "151:14075",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4269",
+      "name": "Video_file_fill_light",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4017",
+      "name": "Video_file",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4223",
+      "name": "Img_box_fill_light",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4001",
+      "name": "Img_box",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4260",
+      "name": "Img_fill_light",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4014",
+      "name": "Img",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4150",
+      "name": "Img_fill_light",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4142",
+      "name": "Img_alt_",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4249",
+      "name": "Img_load_box",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4005",
+      "name": "Img_load_box",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4235",
+      "name": "img_out",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4010",
+      "name": "img_out",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4063",
+      "name": "img_rol",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4049",
+      "name": "img_rol",
+      "group": "Media",
+      "groupId": "151:14083",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5210",
+      "name": "mobile_fill",
+      "group": "Devices",
+      "groupId": "151:14100",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5207",
+      "name": "mobile",
+      "group": "Devices",
+      "groupId": "151:14100",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5247",
+      "name": "desktop_fill",
+      "group": "Devices",
+      "groupId": "151:14100",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5241",
+      "name": "desktop",
+      "group": "Devices",
+      "groupId": "151:14100",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5253",
+      "name": "Tablet",
+      "group": "Devices",
+      "groupId": "151:14100",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5201",
+      "name": "Mouse",
+      "group": "Devices",
+      "groupId": "151:14100",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5262",
+      "name": "CPU",
+      "group": "Devices",
+      "groupId": "151:14100",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5292",
+      "name": "Gamepad",
+      "group": "Devices",
+      "groupId": "151:14100",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5545",
+      "name": "Compass_fill",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5574",
+      "name": "Compass",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5549",
+      "name": "Pin_fill",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5577",
+      "name": "Pin",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5553",
+      "name": "Pin_alt_fill",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5581",
+      "name": "Pin_alt",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5558",
+      "name": "Gps_fixed_fill",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5586",
+      "name": "Gps_fixed",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5566",
+      "name": "Target_fill",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5593",
+      "name": "Target",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5727",
+      "name": "Map_fill",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5723",
+      "name": "Map",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5693",
+      "name": "Tree_fill",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5697",
+      "name": "Tree",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5806",
+      "name": "world_fill",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5800",
+      "name": "world",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5834",
+      "name": "world_alt_fill",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5829",
+      "name": "world_alt",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5870",
+      "name": "globу_fill",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5866",
+      "name": "globe",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5876",
+      "name": "world_2",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5703",
+      "name": "Anchor",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5709",
+      "name": "Taxi",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5747",
+      "name": "suitcase_fill",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5741",
+      "name": "suitcase",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5777",
+      "name": "Basket",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5792",
+      "name": "Pass_fill",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5788",
+      "name": "Pass",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5753",
+      "name": "Glass",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5761",
+      "name": "pool",
+      "group": "Navigation",
+      "groupId": "151:14119",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6819",
+      "name": "Compass_north",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6815",
+      "name": "Compass_north_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6499",
+      "name": "Navigate_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6496",
+      "name": "Navigate",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6689",
+      "name": "Map_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6684",
+      "name": "Map",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6796",
+      "name": "Pointers_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6790",
+      "name": "Pointers",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6713",
+      "name": "Favorites_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6710",
+      "name": "Favorites",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6729",
+      "name": "Direction_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6725",
+      "name": "Direction",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6771",
+      "name": "Direction_alt_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6767",
+      "name": "Direction_alt",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6740",
+      "name": "Direction_alt_2_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6736",
+      "name": "Direction_alt_2",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6752",
+      "name": "Direction_alt_3_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6747",
+      "name": "Direction_alt_3",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6525",
+      "name": "Road_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6519",
+      "name": "Road",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6539",
+      "name": "Road_alt_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6533",
+      "name": "Road_alt",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6567",
+      "name": "Road_finish_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6562",
+      "name": "Road_finish",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6586",
+      "name": "Compas_mini_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6583",
+      "name": "Compas_mini",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6612",
+      "name": "Speed_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6607",
+      "name": "Speed",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6632",
+      "name": "Speed_alt",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6629",
+      "name": "Speed_alt",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6468",
+      "name": "Compass_alt_fill",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6464",
+      "name": "Compass_alt",
+      "group": "Route & Direction",
+      "groupId": "151:14182",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7680",
+      "name": "Bell_fill",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7591",
+      "name": "Bell",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7674",
+      "name": "Bell_pin_fill",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7594",
+      "name": "Bell_pin",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7731",
+      "name": "Fire_fill",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7725",
+      "name": "Fire",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7780",
+      "name": "Fire_fill",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7758",
+      "name": "Fire",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7689",
+      "name": "Ring_fill",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7600",
+      "name": "Ring",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7683",
+      "name": "Lamp_fill",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7605",
+      "name": "Lamp",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7694",
+      "name": "Fire_fill",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7610",
+      "name": "Fire",
+      "group": "Alerts",
+      "groupId": "151:14249",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8665",
+      "name": "Setting_fill",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8525",
+      "name": "Setting_line",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8661",
+      "name": "Setting_alt_fill",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8522",
+      "name": "Setting_alt_line",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8682",
+      "name": "Edit_fill",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8533",
+      "name": "Edit",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8538",
+      "name": "Edit_fill",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8536",
+      "name": "Edit_alt",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8673",
+      "name": "Search_alt_fill",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8549",
+      "name": "Search_alt",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8678",
+      "name": "Search_fill",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8553",
+      "name": "Search",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8686",
+      "name": "Question_fill",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8556",
+      "name": "Question",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8691",
+      "name": "Info_fill",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8560",
+      "name": "Info",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8699",
+      "name": "On_button_fill",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8696",
+      "name": "On_button",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8717",
+      "name": "Info_fill",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8722",
+      "name": "Info",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8731",
+      "name": "Info_alt_fill",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8726",
+      "name": "Info_alt",
+      "group": "Settings & Info",
+      "groupId": "151:14280",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14363",
+      "name": "drink_fill",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14358",
+      "name": "drink",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14368",
+      "name": "Pizza",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14386",
+      "name": "Orange",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14398",
+      "name": "Cake",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14418",
+      "name": "ice_cream",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14426",
+      "name": "ice_cream_1",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14436",
+      "name": "burger",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14442",
+      "name": "burger",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14448",
+      "name": "pot",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14452",
+      "name": "ladle",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14487",
+      "name": "cocktail_fill",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14478",
+      "name": "cocktail",
+      "group": "Food & Drink",
+      "groupId": "151:14305",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14868",
+      "name": "Chart_fill",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14688",
+      "name": "Chart",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14875",
+      "name": "Chart_alt_fill",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14703",
+      "name": "Chart_alt",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14883",
+      "name": "Pipe_fill",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14750",
+      "name": "Pipe",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14879",
+      "name": "Critical_fill",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14765",
+      "name": "Critical",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14770",
+      "name": "candlestick",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14799",
+      "name": "Bubble_fill",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14795",
+      "name": "Bubble",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14706",
+      "name": "Line_up",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14712",
+      "name": "Waterfall",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14899",
+      "name": "Colum_up_fill",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14726",
+      "name": "Colum_up",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14807",
+      "name": "doughnut_chart",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14903",
+      "name": "pie_chart_fill",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14815",
+      "name": "pie_chart",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14734",
+      "name": "pyramid_chart",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14888",
+      "name": "table_settings",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14849",
+      "name": "Chart_pin",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14853",
+      "name": "Chart_xy",
+      "group": "Charts",
+      "groupId": "151:14321",
+      "width": 24,
+      "height": 24.133333206176758,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14195",
+      "name": "humidity_fill",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24.049999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14192",
+      "name": "humidity",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14231",
+      "name": "Turbine_fill",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24.049999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14202",
+      "name": "Pressure",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14254",
+      "name": "Materials_fill",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24.049999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14218",
+      "name": "Turbine",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14265",
+      "name": "oil_fill",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24.049999237060547,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14251",
+      "name": "Materials",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14262",
+      "name": "oil",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13971",
+      "name": "Out",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13990",
+      "name": "In",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13984",
+      "name": "Full",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13974",
+      "name": "Full",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14007",
+      "name": "Full_alt",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14015",
+      "name": "Size_down",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13993",
+      "name": "Size_right_up",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14021",
+      "name": "Full",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14028",
+      "name": "Full_alt",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14033",
+      "name": "Full_Screen_Corner",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14026",
+      "name": "Reduce",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14036",
+      "name": "Move",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14046",
+      "name": "Move_alt",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14071",
+      "name": "Regroup",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14077",
+      "name": "External",
+      "group": "Climate",
+      "groupId": "151:14346",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14125",
+      "name": "circle_left",
+      "group": "Refresh & Cycle",
+      "groupId": "151:14373",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14100",
+      "name": "circle_right",
+      "group": "Refresh & Cycle",
+      "groupId": "151:14373",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14111",
+      "name": "box_refresh_right",
+      "group": "Refresh & Cycle",
+      "groupId": "151:14373",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14114",
+      "name": "box_refresh_alt_right",
+      "group": "Refresh & Cycle",
+      "groupId": "151:14373",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14103",
+      "name": "circle_right_alt",
+      "group": "Refresh & Cycle",
+      "groupId": "151:14373",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14134",
+      "name": "Refresh",
+      "group": "Refresh & Cycle",
+      "groupId": "151:14373",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14137",
+      "name": "Refresh_2",
+      "group": "Refresh & Cycle",
+      "groupId": "151:14373",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13709",
+      "name": "Arrow_alt_left",
+      "group": "Arrows alt",
+      "groupId": "151:14383",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13713",
+      "name": "Arrow_alt_lright",
+      "group": "Arrows alt",
+      "groupId": "151:14383",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13717",
+      "name": "Arrow_alt_ltop",
+      "group": "Arrows alt",
+      "groupId": "151:14383",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13721",
+      "name": "Arrow_alt_ldown",
+      "group": "Arrows alt",
+      "groupId": "151:14383",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13633",
+      "name": "Back",
+      "group": "Back & Return",
+      "groupId": "151:14390",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13635",
+      "name": "Return",
+      "group": "Back & Return",
+      "groupId": "151:14390",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13637",
+      "name": "Up",
+      "group": "Back & Return",
+      "groupId": "151:14390",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13639",
+      "name": "Down",
+      "group": "Back & Return",
+      "groupId": "151:14390",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13581",
+      "name": "Line_out",
+      "group": "Line in & out",
+      "groupId": "151:14397",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13597",
+      "name": "Line_in",
+      "group": "Line in & out",
+      "groupId": "151:14397",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13589",
+      "name": "Line_out_alt",
+      "group": "Line in & out",
+      "groupId": "151:14397",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13605",
+      "name": "Line_in_alt",
+      "group": "Line in & out",
+      "groupId": "151:14397",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14155",
+      "name": "package",
+      "group": "Packages",
+      "groupId": "151:14404",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14181",
+      "name": "package_search",
+      "group": "Packages",
+      "groupId": "151:14404",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14187",
+      "name": "package_car",
+      "group": "Packages",
+      "groupId": "151:14404",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14158",
+      "name": "package_box",
+      "group": "Packages",
+      "groupId": "151:14404",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14164",
+      "name": "package_box_close",
+      "group": "Packages",
+      "groupId": "151:14404",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14177",
+      "name": "package_favourite",
+      "group": "Packages",
+      "groupId": "151:14404",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14169",
+      "name": "package_box_alt",
+      "group": "Packages",
+      "groupId": "151:14404",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14174",
+      "name": "package_favourite_alt",
+      "group": "Packages",
+      "groupId": "151:14404",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4546",
+      "name": "battery_full_fill",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4314",
+      "name": "battery_full",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4552",
+      "name": "battery_low_light_fill",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4336",
+      "name": "battery_low",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4432",
+      "name": "lightning_light",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4320",
+      "name": "lightning",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4560",
+      "name": "lightning_alt_fill_light",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4308",
+      "name": "lightning_alt",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4333",
+      "name": "lightning_ring_fill_light",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4330",
+      "name": "lightning_ring",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4379",
+      "name": "NFC",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4353",
+      "name": "NFC",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4506",
+      "name": "Camera",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:4482",
+      "name": "Camera",
+      "group": "Battery & NFC",
+      "groupId": "151:14416",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5219",
+      "name": "watch",
+      "group": "Watch",
+      "groupId": "151:14433",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5227",
+      "name": "watch_alt",
+      "group": "Watch",
+      "groupId": "151:14433",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5532",
+      "name": "Box_fill",
+      "group": "Box & Archive",
+      "groupId": "151:14440",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5460",
+      "name": "Box",
+      "group": "Box & Archive",
+      "groupId": "151:14440",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5496",
+      "name": "Arhive_fill",
+      "group": "Box & Archive",
+      "groupId": "151:14440",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5493",
+      "name": "Arhive",
+      "group": "Box & Archive",
+      "groupId": "151:14440",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5515",
+      "name": "Box_open_fill",
+      "group": "Box & Archive",
+      "groupId": "151:14440",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5512",
+      "name": "Box_open",
+      "group": "Box & Archive",
+      "groupId": "151:14440",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5476",
+      "name": "Box_alt_fill",
+      "group": "Box & Archive",
+      "groupId": "151:14440",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:5464",
+      "name": "Box_alt",
+      "group": "Box & Archive",
+      "groupId": "151:14440",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6441",
+      "name": "Arhive_fill",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6427",
+      "name": "Arhive",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6276",
+      "name": "Arhive_alt_big_fill",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6273",
+      "name": "Arhive_alt_big",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6296",
+      "name": "Arhive_alt_fill",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6293",
+      "name": "Arhive_alt_small",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6446",
+      "name": "Arhive_load_fill",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6226",
+      "name": "Arhive_load",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6254",
+      "name": "Arhive_import_fill",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6250",
+      "name": "Arhive_import",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6262",
+      "name": "Arhive_export_fill",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6258",
+      "name": "Arhive_export",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6382",
+      "name": "Arhive_alt_add_fill",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6378",
+      "name": "Arhive_alt_add",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6391",
+      "name": "Arhive_alt_export_fill",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6387",
+      "name": "Arhive_alt_export",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6403",
+      "name": "Arhive_alt_add_list_fill",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6396",
+      "name": "Arhive_alt_add_list",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6238",
+      "name": "Arhive_plane",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6348",
+      "name": "Arhives_alt",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6360",
+      "name": "Arhives_group_docks",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6319",
+      "name": "Arhive_alt_small_lock",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6312",
+      "name": "Arhive_alt_small_add",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6328",
+      "name": "Arhive_alt_small_secure_light",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:6338",
+      "name": "Data_bank",
+      "group": "Archive & Data",
+      "groupId": "151:14459",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7353",
+      "name": "Chield_fill",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7242",
+      "name": "Chield",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7264",
+      "name": "Chield_alt_fill",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7244",
+      "name": "Chield_alt",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7355",
+      "name": "Chield_check_fill",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7273",
+      "name": "Chield_check",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7334",
+      "name": "Lock_fill",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7194",
+      "name": "Lock",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7342",
+      "name": "Lock_alt_fill",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7208",
+      "name": "Lock_alt",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7345",
+      "name": "Unlock_fill",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7226",
+      "name": "Unlock",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7359",
+      "name": "Key_fill",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7282",
+      "name": "Key",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7310",
+      "name": "Key_alt_fill",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7306",
+      "name": "Key_alt",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7368",
+      "name": "hide_eye_fill",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7378",
+      "name": "hide_eye",
+      "group": "Security",
+      "groupId": "151:14512",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7531",
+      "name": "Sign_out",
+      "group": "Sign in & out",
+      "groupId": "151:14551",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7546",
+      "name": "Sign_out_circle",
+      "group": "Sign in & out",
+      "groupId": "151:14551",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7526",
+      "name": "Sign_in",
+      "group": "Sign in & out",
+      "groupId": "151:14551",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7543",
+      "name": "Sign_in_circle",
+      "group": "Sign in & out",
+      "groupId": "151:14551",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7536",
+      "name": "Sign_out_squre_fill",
+      "group": "Sign in & out",
+      "groupId": "151:14551",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7549",
+      "name": "Sign_out_squre",
+      "group": "Sign in & out",
+      "groupId": "151:14551",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7522",
+      "name": "Sign_in_squre_fill",
+      "group": "Sign in & out",
+      "groupId": "151:14551",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:7540",
+      "name": "Sign_in_squre",
+      "group": "Sign in & out",
+      "groupId": "151:14551",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8128",
+      "name": "happy",
+      "group": "Emoji",
+      "groupId": "151:14570",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8200",
+      "name": "Sad",
+      "group": "Emoji",
+      "groupId": "151:14570",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8148",
+      "name": "Lol",
+      "group": "Emoji",
+      "groupId": "151:14570",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8188",
+      "name": "Wow",
+      "group": "Emoji",
+      "groupId": "151:14570",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8224",
+      "name": "Sad_alt",
+      "group": "Emoji",
+      "groupId": "151:14570",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8234",
+      "name": "Sad_alt_2",
+      "group": "Emoji",
+      "groupId": "151:14570",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8210",
+      "name": "Angry",
+      "group": "Emoji",
+      "groupId": "151:14570",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8138",
+      "name": "happy",
+      "group": "Emoji",
+      "groupId": "151:14570",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8162",
+      "name": "Rofl",
+      "group": "Emoji",
+      "groupId": "151:14570",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8176",
+      "name": "thumb_up",
+      "group": "Emoji",
+      "groupId": "151:14570",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:8184",
+      "name": "thumb_down",
+      "group": "Emoji",
+      "groupId": "151:14570",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13273",
+      "name": "Chat_fill",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13023",
+      "name": "Chat",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13285",
+      "name": "Chat_plus_fill",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13035",
+      "name": "Chat_plus",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13279",
+      "name": "Chat_alt_add_fill",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13053",
+      "name": "Chat_alt_add",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13252",
+      "name": "Chat_alt_fill",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13066",
+      "name": "Chat_alt",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13258",
+      "name": "Chat_plus_fill",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13120",
+      "name": "Chat_plus",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13229",
+      "name": "Chat_search_fill",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13223",
+      "name": "Chat_search",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13267",
+      "name": "Chat_alt_add_fill",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13142",
+      "name": "Chat_alt_add",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13242",
+      "name": "Chat_alt_2_fill",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13078",
+      "name": "Chat_alt_2",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13246",
+      "name": "Chat_alt_3_fill",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13099",
+      "name": "Chat_alt_3",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13018",
+      "name": "insta_fill",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:12999",
+      "name": "insta",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13195",
+      "name": "comment_fill",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13189",
+      "name": "comment",
+      "group": "Chat & Social",
+      "groupId": "151:14584",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14497",
+      "name": "stethoscope ",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14517",
+      "name": "Dna",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14541",
+      "name": "Temperature_fill",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14533",
+      "name": "Temperature",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14558",
+      "name": "Blood_fill",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14554",
+      "name": "Blood",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14569",
+      "name": "Blood_add",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14574",
+      "name": "Blood_minus",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14600",
+      "name": "flash_fill",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14593",
+      "name": "flash",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14614",
+      "name": "pil_fill",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14611",
+      "name": "pil",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14623",
+      "name": "pils",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14639",
+      "name": "Pipette _fill",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14634",
+      "name": "Pipette ",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14650",
+      "name": "Knife ",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14660",
+      "name": "Bed",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14676",
+      "name": "Mask_fill",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14670",
+      "name": "Mask",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14685",
+      "name": "Tooth_fill",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14683",
+      "name": "Tooth",
+      "group": "Health",
+      "groupId": "151:14609",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15371",
+      "name": "sound_max_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15326",
+      "name": "sound_max",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15375",
+      "name": "sound_min_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15330",
+      "name": "sound_min",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15378",
+      "name": "sound_mute_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15333",
+      "name": "sound_mute",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15382",
+      "name": "Music_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15337",
+      "name": "Music",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15384",
+      "name": "Sound_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15339",
+      "name": "Sound",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15386",
+      "name": "Play_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15341",
+      "name": "Play",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15403",
+      "name": "Video_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15360",
+      "name": "Video",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15394",
+      "name": "Mic_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15343",
+      "name": "Mic",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15398",
+      "name": "Mic_alt_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15353",
+      "name": "Mic_alt",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15388",
+      "name": "Headphones_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15347",
+      "name": "Headphones_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15366",
+      "name": "Stop_and_play_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15321",
+      "name": "Stop_and_play",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15363",
+      "name": "Stop_fill",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15318",
+      "name": "Stop",
+      "group": "Sound",
+      "groupId": "151:14633",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:14309",
+      "name": "soccer",
+      "group": "Sport",
+      "groupId": "151:14660",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15862",
+      "name": "3d_box_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15860",
+      "name": "3d_box",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15879",
+      "name": "Layers_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15871",
+      "name": "Layers",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15933",
+      "name": "Eye_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15924",
+      "name": "Eye",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15907",
+      "name": "Save_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15903",
+      "name": "Save",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16142",
+      "name": "Server_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16136",
+      "name": "Server",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16163",
+      "name": "Database_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16159",
+      "name": "Database",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15942",
+      "name": "Stackframe_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15940",
+      "name": "Stackframe",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16117",
+      "name": "Line_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15946",
+      "name": "Line",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16113",
+      "name": "Line_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15950",
+      "name": "Line_alt",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16062",
+      "name": "Nesting_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15954",
+      "name": "Nesting",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16066",
+      "name": "Subttasks_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15966",
+      "name": "Subttasks",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16108",
+      "name": "Subttasks_alt_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15984",
+      "name": "Subttasks_alt",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16121",
+      "name": "Bug_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16017",
+      "name": "Bug",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16133",
+      "name": "Alarm_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16053",
+      "name": "Alarm",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16099",
+      "name": "ITO_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16072",
+      "name": "ITO",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15685",
+      "name": "link_fill",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15681",
+      "name": "link",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15712",
+      "name": "link_alt",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15693",
+      "name": "Text",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:15703",
+      "name": "12",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16179",
+      "name": "color_picker",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16182",
+      "name": "Center_pick",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16186",
+      "name": "Center_pick_alt",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16190",
+      "name": "Move_object",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16194",
+      "name": "Ring_move",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:16200",
+      "name": "Password",
+      "group": "Layers & 3D",
+      "groupId": "151:14664",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13765",
+      "name": "Expand_left",
+      "group": "Expand",
+      "groupId": "151:14708",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13767",
+      "name": "Expand_right",
+      "group": "Expand",
+      "groupId": "151:14708",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13769",
+      "name": "Expand_up",
+      "group": "Expand",
+      "groupId": "151:14708",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13771",
+      "name": "Expand_down",
+      "group": "Expand",
+      "groupId": "151:14708",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13693",
+      "name": "Refund_back",
+      "group": "Refund",
+      "groupId": "151:14715",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13681",
+      "name": "Refund_ring_back",
+      "group": "Refund",
+      "groupId": "151:14715",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13695",
+      "name": "Refund_Forward",
+      "group": "Refund",
+      "groupId": "151:14715",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13684",
+      "name": "Refund_ring_forward",
+      "group": "Refund",
+      "groupId": "151:14715",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13697",
+      "name": "Refund_top",
+      "group": "Refund",
+      "groupId": "151:14715",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13687",
+      "name": "Refund_ring_top",
+      "group": "Refund",
+      "groupId": "151:14715",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13699",
+      "name": "Refund_down",
+      "group": "Refund",
+      "groupId": "151:14715",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    },
+    {
+      "id": "56:13690",
+      "name": "Refund_ring_down",
+      "group": "Refund",
+      "groupId": "151:14715",
+      "width": 24,
+      "height": 24,
+      "svgAvailable": true
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "snapshot": "2026-12-22T22:09:17.525Z",
+  "group": "dragdrop",
+  "purpose": "Перетаскивание файла",
+  "sets": [
+    {
+      "group": "dragdrop",
+      "id": "158:23308",
+      "name": "dropzone",
+      "theme": "light",
+      "kind": "set",
+      "path": [
+        "Design system 2.0",
+        "Drag&Drop",
+        "dropzone"
+      ],
+      "definitions": {
+        "Title#158:1056": {
+          "type": "TEXT",
+          "defaultValue": "Перетащите файл сюда"
+        },
+        "Hint#158:1061": {
+          "type": "TEXT",
+          "defaultValue": "или выберите на компьютере"
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover",
+            "dragover",
+            "disabled"
+          ]
+        }
+      },
+      "variantCount": 4,
+      "variants": [
+        {
+          "id": "158:23284",
+          "name": "State=default",
+          "properties": {
+            "State": "default"
+          },
+          "layerStatus": "ok",
+          "width": 340,
+          "height": 160,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "derivedHex": "#FFFFFF",
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.7607843279838562,
+                "g": 0.7686274647712708,
+                "b": 0.8117647171020508
+              },
+              "derivedHex": "#C2C4CF",
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "id": "158:23290",
+          "name": "State=hover",
+          "properties": {
+            "State": "hover"
+          },
+          "layerStatus": "ok",
+          "width": 340,
+          "height": 160,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 0.9450980424880981,
+                "b": 0.9686274528503418
+              },
+              "derivedHex": "#FFF1F7",
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 0.5411764979362488,
+                "b": 0.7647058963775635
+              },
+              "derivedHex": "#FF8AC3",
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "id": "158:23296",
+          "name": "State=dragover",
+          "properties": {
+            "State": "dragover"
+          },
+          "layerStatus": "ok",
+          "width": 340,
+          "height": 160,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 0.9450980424880981,
+                "b": 0.9686274528503418
+              },
+              "derivedHex": "#FFF1F7",
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 0.054901961237192154,
+                "b": 0.5137255191802979
+              },
+              "derivedHex": "#FF0E83",
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "id": "158:23302",
+          "name": "State=disabled",
+          "properties": {
+            "State": "disabled"
+          },
+          "layerStatus": "ok",
+          "width": 340,
+          "height": 160,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.9686274528503418,
+                "g": 0.9686274528503418,
+                "b": 0.9764705896377563
+              },
+              "derivedHex": "#F7F7F9",
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.8627451062202454,
+                "g": 0.8666666746139526,
+                "b": 0.8941176533699036
+              },
+              "derivedHex": "#DCDDE4",
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "dragdrop",
+      "id": "191:1811",
+      "name": "dropzone",
+      "theme": "dark",
+      "kind": "set",
+      "path": [
+        "Design system 2.0",
+        "Drag&Drop · Dark",
+        "dropzone"
+      ],
+      "definitions": {
+        "Title#158:1056": {
+          "type": "TEXT",
+          "defaultValue": "Перетащите файл сюда"
+        },
+        "Hint#158:1061": {
+          "type": "TEXT",
+          "defaultValue": "или выберите на компьютере"
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover",
+            "dragover",
+            "disabled"
+          ]
+        }
+      },
+      "variantCount": 4,
+      "variants": [
+        {
+          "id": "191:1812",
+          "name": "State=default",
+          "properties": {
+            "State": "default"
+          },
+          "layerStatus": "ok",
+          "width": 340,
+          "height": 160,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.13333334028720856,
+                "g": 0.1411764770746231,
+                "b": 0.18039216101169586
+              },
+              "derivedHex": "#22242E",
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:189:678"
+                }
+              }
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.4431372582912445,
+                "g": 0.45490196347236633,
+                "b": 0.5411764979362488
+              },
+              "derivedHex": "#71748A",
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:189:681"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "191:1816",
+          "name": "State=hover",
+          "properties": {
+            "State": "hover"
+          },
+          "layerStatus": "ok",
+          "width": 340,
+          "height": 160,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 0.9450980424880981,
+                "b": 0.9686274528503418
+              },
+              "derivedHex": "#FFF1F7",
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 0.5411764979362488,
+                "b": 0.7647058963775635
+              },
+              "derivedHex": "#FF8AC3",
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "id": "191:1820",
+          "name": "State=dragover",
+          "properties": {
+            "State": "dragover"
+          },
+          "layerStatus": "ok",
+          "width": 340,
+          "height": 160,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 0.9450980424880981,
+                "b": 0.9686274528503418
+              },
+              "derivedHex": "#FFF1F7",
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 0.054901961237192154,
+                "b": 0.5137255191802979
+              },
+              "derivedHex": "#FF0E83",
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:189:686"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "191:1824",
+          "name": "State=disabled",
+          "properties": {
+            "State": "disabled"
+          },
+          "layerStatus": "ok",
+          "width": 340,
+          "height": 160,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 10,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.04313725605607033,
+                "g": 0.0470588244497776,
+                "b": 0.062745101749897
+              },
+              "derivedHex": "#0B0C10",
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:189:677"
+                }
+              }
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.3294117748737335,
+                "g": 0.34117648005485535,
+                "b": 0.40784314274787903
+              },
+              "derivedHex": "#545768",
+              "boundVariables": {
+                "color": {
+                  "type": "VARIABLE_ALIAS",
+                  "id": "VariableID:189:680"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

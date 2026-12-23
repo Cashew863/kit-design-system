@@ -1,0 +1,328 @@
+{
+  "schema": "kit-agent-ready-v1",
+  "snapshot": "2026-12-22T22:09:17.525Z",
+  "groups": [
+    {
+      "group": "button",
+      "description": "Действие, подтверждение, отправка",
+      "contract": "design-system/contracts/button.json",
+      "sets": [
+        {
+          "id": "153:20763",
+          "name": "button 2.0",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 225
+        },
+        {
+          "id": "190:889",
+          "name": "button 2.0",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 225
+        }
+      ]
+    },
+    {
+      "group": "chips",
+      "description": "Фильтры, выбор или удаление элемента",
+      "contract": "design-system/contracts/chips.json",
+      "sets": [
+        {
+          "id": "154:21623",
+          "name": "chip / toggle",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 8
+        },
+        {
+          "id": "154:21640",
+          "name": "chip / removable",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 4
+        },
+        {
+          "id": "191:1002",
+          "name": "chip / toggle",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 8
+        },
+        {
+          "id": "191:1022",
+          "name": "chip / removable",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 4
+        }
+      ]
+    },
+    {
+      "group": "badges",
+      "description": "Метки и краткие признаки",
+      "contract": "design-system/contracts/badges.json",
+      "sets": [
+        {
+          "id": "154:21692",
+          "name": "badge / text",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 4
+        },
+        {
+          "id": "154:21705",
+          "name": "badge / icon",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 4
+        },
+        {
+          "id": "191:1054",
+          "name": "badge / text",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 4
+        },
+        {
+          "id": "191:1074",
+          "name": "badge / icon",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 4
+        }
+      ]
+    },
+    {
+      "group": "switches",
+      "description": "Одиночный выбор, независимые флаги, переключение",
+      "contract": "design-system/contracts/switches.json",
+      "sets": [
+        {
+          "id": "154:21763",
+          "name": "control / radio",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 10
+        },
+        {
+          "id": "154:21784",
+          "name": "control / checkbox",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 10
+        },
+        {
+          "id": "154:21805",
+          "name": "control / toggle",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 10
+        },
+        {
+          "id": "154:22291",
+          "name": "control / labeled",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 30
+        },
+        {
+          "id": "191:1121",
+          "name": "control / radio",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 10
+        },
+        {
+          "id": "191:1150",
+          "name": "control / checkbox",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 10
+        },
+        {
+          "id": "191:1169",
+          "name": "control / toggle",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 10
+        },
+        {
+          "id": "191:1193",
+          "name": "control / labeled",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 30
+        }
+      ]
+    },
+    {
+      "group": "inputs",
+      "description": "Однострочный ввод, подпись, подсказка",
+      "contract": "design-system/contracts/inputs.json",
+      "sets": [
+        {
+          "id": "154:22025",
+          "name": "input / field",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 12
+        },
+        {
+          "id": "190:679",
+          "name": "input / field",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 12
+        }
+      ]
+    },
+    {
+      "group": "textarea",
+      "description": "Многострочный ввод",
+      "contract": "design-system/contracts/textarea.json",
+      "sets": [
+        {
+          "id": "158:22846",
+          "name": "textarea",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 5
+        },
+        {
+          "id": "191:1407",
+          "name": "textarea",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 5
+        }
+      ]
+    },
+    {
+      "group": "select",
+      "description": "Выбор одного значения",
+      "contract": "design-system/contracts/select.json",
+      "sets": [
+        {
+          "id": "158:22986",
+          "name": "select",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 5
+        },
+        {
+          "id": "191:1508",
+          "name": "select",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 5
+        }
+      ]
+    },
+    {
+      "group": "dropdown",
+      "description": "Пункты выпадающего списка и контейнер",
+      "contract": "design-system/contracts/dropdown.json",
+      "sets": [
+        {
+          "id": "158:23090",
+          "name": "dropdown / item",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 5
+        },
+        {
+          "id": "158:23091",
+          "name": "dropdown / panel",
+          "theme": "light",
+          "kind": "component",
+          "variantCount": 1
+        },
+        {
+          "id": "191:1629",
+          "name": "dropdown / item",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 5
+        },
+        {
+          "id": "191:1644",
+          "name": "dropdown / panel",
+          "theme": "dark",
+          "kind": "component",
+          "variantCount": 1
+        }
+      ]
+    },
+    {
+      "group": "multiselect",
+      "description": "Выбор нескольких значений",
+      "contract": "design-system/contracts/multiselect.json",
+      "sets": [
+        {
+          "id": "158:23222",
+          "name": "multiselect",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 5
+        },
+        {
+          "id": "191:1673",
+          "name": "multiselect",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 5
+        }
+      ]
+    },
+    {
+      "group": "dragdrop",
+      "description": "Перетаскивание файла",
+      "contract": "design-system/contracts/dragdrop.json",
+      "sets": [
+        {
+          "id": "158:23308",
+          "name": "dropzone",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 4
+        },
+        {
+          "id": "191:1811",
+          "name": "dropzone",
+          "theme": "dark",
+          "kind": "set",
+          "variantCount": 4
+        }
+      ]
+    },
+    {
+      "group": "uploader",
+      "description": "Выбор файла",
+      "contract": "design-system/contracts/uploader.json",
+      "sets": [
+        {
+          "id": "158:23351",
+          "name": "uploader",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 4
+        }
+      ]
+    },
+    {
+      "group": "number",
+      "description": "Ввод числа",
+      "contract": "design-system/contracts/number.json",
+      "sets": [
+        {
+          "id": "158:23416",
+          "name": "number",
+          "theme": "light",
+          "kind": "set",
+          "variantCount": 5
+        }
+      ]
+    }
+  ]
+}

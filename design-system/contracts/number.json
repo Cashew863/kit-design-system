@@ -1,0 +1,294 @@
+{
+  "snapshot": "2026-12-22T22:09:17.525Z",
+  "group": "number",
+  "purpose": "Ввод числа",
+  "sets": [
+    {
+      "group": "number",
+      "id": "158:23416",
+      "name": "number",
+      "theme": "light",
+      "kind": "set",
+      "path": [
+        "Design system 2.0",
+        "Number",
+        "number"
+      ],
+      "definitions": {
+        "Value#158:1076": {
+          "type": "TEXT",
+          "defaultValue": "12"
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover",
+            "focused",
+            "error",
+            "disabled"
+          ]
+        }
+      },
+      "variantCount": 5,
+      "variants": [
+        {
+          "id": "158:23371",
+          "name": "State=default",
+          "properties": {
+            "State": "default"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 6,
+          "padding": [
+            0,
+            8,
+            0,
+            16
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "derivedHex": "#FFFFFF",
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.7607843279838562,
+                "g": 0.7686274647712708,
+                "b": 0.8117647171020508
+              },
+              "derivedHex": "#C2C4CF",
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "id": "158:23380",
+          "name": "State=hover",
+          "properties": {
+            "State": "hover"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 6,
+          "padding": [
+            0,
+            8,
+            0,
+            16
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "derivedHex": "#FFFFFF",
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.4431372582912445,
+                "g": 0.45490196347236633,
+                "b": 0.5411764979362488
+              },
+              "derivedHex": "#71748A",
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "id": "158:23389",
+          "name": "State=focused",
+          "properties": {
+            "State": "focused"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 6,
+          "padding": [
+            0,
+            8,
+            0,
+            16
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "derivedHex": "#FFFFFF",
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.43529412150382996,
+                "g": 0.5490196347236633,
+                "b": 1
+              },
+              "derivedHex": "#6F8CFF",
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "id": "158:23398",
+          "name": "State=error",
+          "properties": {
+            "State": "error"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 6,
+          "padding": [
+            0,
+            8,
+            0,
+            16
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 1,
+                "g": 1,
+                "b": 1
+              },
+              "derivedHex": "#FFFFFF",
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.8980392217636108,
+                "g": 0.13725490868091583,
+                "b": 0.239215686917305
+              },
+              "derivedHex": "#E5233D",
+              "boundVariables": {}
+            }
+          ]
+        },
+        {
+          "id": "158:23407",
+          "name": "State=disabled",
+          "properties": {
+            "State": "disabled"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 48,
+          "layoutMode": "HORIZONTAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "itemSpacing": 6,
+          "padding": [
+            0,
+            8,
+            0,
+            16
+          ],
+          "cornerRadius": 16,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.9686274528503418,
+                "g": 0.9686274528503418,
+                "b": 0.9764705896377563
+              },
+              "derivedHex": "#F7F7F9",
+              "boundVariables": {}
+            }
+          ],
+          "strokes": [
+            {
+              "type": "SOLID",
+              "visible": true,
+              "opacity": 1,
+              "color": {
+                "r": 0.8627451062202454,
+                "g": 0.8666666746139526,
+                "b": 0.8941176533699036
+              },
+              "derivedHex": "#DCDDE4",
+              "boundVariables": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

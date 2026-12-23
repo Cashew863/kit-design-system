@@ -1,0 +1,361 @@
+{
+  "snapshot": "2026-12-22T22:09:17.525Z",
+  "group": "textarea",
+  "purpose": "Многострочный ввод",
+  "sets": [
+    {
+      "group": "textarea",
+      "id": "158:22846",
+      "name": "textarea",
+      "theme": "light",
+      "kind": "set",
+      "path": [
+        "Design system 2.0",
+        "TextArea",
+        "textarea"
+      ],
+      "definitions": {
+        "Label#158:947": {
+          "type": "TEXT",
+          "defaultValue": "Комментарий"
+        },
+        "Value#158:953": {
+          "type": "TEXT",
+          "defaultValue": "Расскажите подробнее о задаче"
+        },
+        "Hint#158:959": {
+          "type": "TEXT",
+          "defaultValue": "До 500 символов"
+        },
+        "Show label#158:965": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Show hint#158:971": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Required#158:977": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover",
+            "focused",
+            "error",
+            "disabled"
+          ]
+        }
+      },
+      "variantCount": 5,
+      "variants": [
+        {
+          "id": "158:22786",
+          "name": "State=default",
+          "properties": {
+            "State": "default"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 172,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "158:22798",
+          "name": "State=hover",
+          "properties": {
+            "State": "hover"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 172,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "158:22810",
+          "name": "State=focused",
+          "properties": {
+            "State": "focused"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 172,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "158:22822",
+          "name": "State=error",
+          "properties": {
+            "State": "error"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 172,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "158:22834",
+          "name": "State=disabled",
+          "properties": {
+            "State": "disabled"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 172,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        }
+      ]
+    },
+    {
+      "group": "textarea",
+      "id": "191:1407",
+      "name": "textarea",
+      "theme": "dark",
+      "kind": "set",
+      "path": [
+        "Design system 2.0",
+        "TextArea · Dark",
+        "textarea"
+      ],
+      "definitions": {
+        "Label#158:947": {
+          "type": "TEXT",
+          "defaultValue": "Комментарий"
+        },
+        "Value#158:953": {
+          "type": "TEXT",
+          "defaultValue": "Расскажите подробнее о задаче"
+        },
+        "Hint#158:959": {
+          "type": "TEXT",
+          "defaultValue": "До 500 символов"
+        },
+        "Show label#158:965": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Show hint#158:971": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "Required#158:977": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "default",
+          "variantOptions": [
+            "default",
+            "hover",
+            "focused",
+            "error",
+            "disabled"
+          ]
+        }
+      },
+      "variantCount": 5,
+      "variants": [
+        {
+          "id": "191:1408",
+          "name": "State=default",
+          "properties": {
+            "State": "default"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 172,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "191:1417",
+          "name": "State=hover",
+          "properties": {
+            "State": "hover"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 172,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "191:1426",
+          "name": "State=focused",
+          "properties": {
+            "State": "focused"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 172,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "191:1435",
+          "name": "State=error",
+          "properties": {
+            "State": "error"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 172,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        },
+        {
+          "id": "191:1444",
+          "name": "State=disabled",
+          "properties": {
+            "State": "disabled"
+          },
+          "layerStatus": "limited_by_design",
+          "width": 340,
+          "height": 172,
+          "layoutMode": "VERTICAL",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "HUG",
+          "itemSpacing": 8,
+          "padding": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "cornerRadius": 0,
+          "fillStyleId": "",
+          "strokeStyleId": "",
+          "fills": [],
+          "strokes": []
+        }
+      ]
+    }
+  ]
+}
