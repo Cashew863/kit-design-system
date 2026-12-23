@@ -190,7 +190,7 @@ function mount(route){
  }
  if(get("fd-icon-search")){
  const q=get("fd-icon-search"),group=get("fd-icon-group"),prev=get("fd-icon-prev"),next=get("fd-icon-next"),result=get("fd-icon-result"),inspector=get("fd-icon-inspector"),tabs=[...root.querySelectorAll("[data-icon-filter]")];let page=0,filter="all",selected=null,style="all";
- const renderPanel=()=>{const v=DATA.icons.find(v=>v.id===selected);inspector.innerHTML=iconInspector(v);inspector.classList.toggle("has-selection",!!v)};
+ const renderPanel=()=>{const v=DATA.icons.find(v=>v.id===selected);inspector.innerHTML=iconInspector(v);inspector.classList.toggle("has-selection",!!v);window.KITMotion?.inspector(inspector,selected)};
  const update=()=>{const r=iconResults(q.value,filter,page,selected,style);page=r.index;if(selected&&!r.visible.some(v=>v.id===selected))selected=null;result.innerHTML=r.html;get("fd-icon-count").textContent=(r.total?r.from+1:0)+"–"+r.to+" из "+r.total;get("fd-icon-page").textContent=(page+1)+" / "+r.pages;prev.disabled=page===0;next.disabled=page===r.pages-1;renderPanel()};
  const chooseFilter=(f)=>{filter=f;page=0;selected=null;tabs.forEach(t=>t.setAttribute("aria-pressed",String(t.dataset.iconFilter===f)));group.value=f.startsWith("@")||f==="all"?"":f;group.classList.toggle("is-active",!!group.value);update()};
  tabs.forEach(t=>t.onclick=()=>chooseFilter(t.dataset.iconFilter));

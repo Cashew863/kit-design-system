@@ -212,6 +212,7 @@ function mount(id,{copy}={}){
   set=next;sourceTheme=set.theme;v=initialVariant(set);p=texts(set);detailsOpen={};draw(focusKey)
  }
  function draw(focusKey=''){
+  const motionBefore=global.KITMotion?.snapshotPreview($('fg-variant-preview'));
   let allThemes=[...new Set(group.sets.map(s=>s.theme))];
   $('fg-stage').dataset.figmaTheme=sourceTheme;
   $('fg-variant-preview').innerHTML=preview(id,set,v,p);
@@ -238,6 +239,7 @@ function mount(id,{copy}={}){
   $('fg-detail').querySelectorAll('[data-select-set]').forEach(el=>el.onclick=()=>{updateSet(group.sets.find(x=>x.id===el.dataset.selectSet));$('fg-stage').scrollIntoView({block:'nearest'})});
   if(focusKey){const next=document.querySelector(focusKey);if(next)next.focus({preventScroll:true})}
   wire();
+  global.KITMotion?.morphPreview(motionBefore,$('fg-variant-preview'));
  }
  function wire(){
   let stage=$('fg-variant-preview'),state=v.properties.State;

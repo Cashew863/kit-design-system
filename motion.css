@@ -1,0 +1,126 @@
+/* Experimental motion layer: finite, responsive and independent of Figma values. */
+:root{
+  --motion-fast:140ms;
+  --motion-medium:220ms;
+  --motion-art:360ms;
+  --motion-ease:cubic-bezier(.2,.75,.25,1);
+  --motion-spring:cubic-bezier(.18,.88,.32,1.12);
+}
+/* Theme and interaction colors are existing tokens; no palette overrides. */
+body,.topbar,.landing-card,.resource-card,.wide-resource,.agent-card,.fg-playground,
+.fg-playground .pg-header,.fg-playground .pg-settings,.demo-stage,.fd-icon-inspector,
+.fd-semantic-card,.fd-color-card,.visual-doc,.mini-input,.mini-button,.mini-chip{
+  transition:background-color var(--motion-medium) var(--motion-ease),border-color var(--motion-fast) var(--motion-ease),color var(--motion-fast) var(--motion-ease);
+}
+.ds-action,.icon-btn,.reset,.copy-code,.result,.nav-group a,.nav-group summary,
+.fd-button,.fd-icon-tab,.fd-icon-style-tabs button,.fg-option span,
+.fg-matrix button,.fg-number button,.fg-multi-open,.fg-dropdown-item {
+  transition:background-color var(--motion-fast) var(--motion-ease),border-color var(--motion-fast) var(--motion-ease),color var(--motion-fast) var(--motion-ease),transform var(--motion-fast) var(--motion-ease);
+}
+.nav-group summary::after{transition:transform var(--motion-medium) var(--motion-ease)}
+.nav-group a[aria-current=page]{box-shadow:inset 2px 0 var(--pink,var(--figma-color-pink-500))}
+:where(.ds-action,.icon-btn,.reset,.copy-code,.fd-button,.fg-number button,.fg-multi-open,.fg-action-button,.fg-button[data-live]):active:not(:disabled){transform:scale(.97)}
+.fg-option:active span{transform:scale(.97)}
+.mobile-menu-glyph path{transform-origin:12px 12px;transition:transform var(--motion-medium) var(--motion-ease),opacity var(--motion-fast)}
+.mobile-toggle[aria-expanded=true] .kit-menu-line-top{transform:translateY(5px) rotate(45deg)}
+.mobile-toggle[aria-expanded=true] .kit-menu-line-mid{opacity:0}
+.mobile-toggle[aria-expanded=true] .kit-menu-line-bottom{transform:translateY(-5px) rotate(-45deg)}
+/* Decorative art responds to attention, not to a continuous timer. */
+.landing-card{
+  position:relative;
+  isolation:isolate;
+  transform:perspective(1100px) rotateX(var(--kit-tilt-x,0deg)) rotateY(var(--kit-tilt-y,0deg));
+  transition:transform var(--motion-medium) var(--motion-ease),box-shadow var(--motion-art) var(--motion-ease),background-color var(--motion-medium) var(--motion-ease),border-color var(--motion-fast) var(--motion-ease);
+}
+.landing-card::before{
+  content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(ellipse at var(--kit-spot-x,50%) var(--kit-spot-y,50%),var(--accent-soft) 0%,transparent 65%);
+  opacity:0;transition:opacity var(--motion-art) var(--motion-ease);
+}
+.landing-card::after{
+  content:"↗";position:absolute;right:20px;top:20px;font-size:22px;line-height:1;color:var(--accent);
+  opacity:0;transform:translate(-4px,4px);transition:opacity var(--motion-fast),transform var(--motion-medium) var(--motion-ease);pointer-events:none;
+}
+.landing-card-copy{position:relative;z-index:1}
+.landing-card h2{padding-right:12px}
+.landing-visual{
+  position:relative;isolation:isolate;
+  transition:transform var(--motion-art) var(--motion-ease);
+}
+.landing-visual::before{
+  content:"";position:absolute;inset:8px 0;z-index:-1;pointer-events:none;
+  background:linear-gradient(to right,transparent calc(50% - .5px),var(--line) 50%,transparent calc(50% + .5px)),linear-gradient(to bottom,transparent calc(50% - .5px),var(--line) 50%,transparent calc(50% + .5px));
+  opacity:.55;
+  mask-image:radial-gradient(ellipse,black 20%,transparent 74%);
+}
+.motion-doc-art{position:relative;display:grid;place-items:center}
+.motion-doc-back{
+  position:absolute;inset:0;z-index:-1;background:var(--accent-soft);border:1px solid var(--line);
+  border-radius:16px;transform:translate(11px,2px) rotate(8deg);
+  transition:transform var(--motion-art) var(--motion-spring),background-color var(--motion-medium);
+}
+.visual-doc{position:relative;transition:transform var(--motion-art) var(--motion-spring),background-color var(--motion-medium),border-color var(--motion-fast)}
+.visual-doc span{transform-origin:left;transition:transform var(--motion-art) var(--motion-spring),background-color var(--motion-medium)}
+.visual-doc span:nth-last-child(2){transition-delay:28ms}
+.visual-doc span:last-child{transition-delay:56ms}
+.sample-aa{transition:transform var(--motion-art) var(--motion-spring);transform-origin:50% 75%}
+.color-strip i{transition:transform var(--motion-art) var(--motion-spring);transform-origin:center bottom}
+.color-strip i:nth-child(2){transition-delay:24ms}
+.color-strip i:nth-child(3){transition-delay:48ms}
+.color-strip i:nth-child(4){transition-delay:72ms}
+.mini-input,.mini-button,.mini-chip{transition:transform var(--motion-art) var(--motion-spring),background-color var(--motion-medium),border-color var(--motion-medium),box-shadow var(--motion-medium)}
+.mini-icon{transition:transform var(--motion-medium) var(--motion-spring)}
+.landing-card:focus-visible::before{opacity:1}
+.landing-card:focus-visible::after{opacity:1;transform:none}
+.landing-card:focus-visible .visual-doc{transform:translate(-5px,-4px) rotate(-5deg)}
+.landing-card:focus-visible .motion-doc-back{transform:translate(17px,3px) rotate(12deg)}
+.landing-card:focus-visible .visual-doc span{background:var(--accent);transform:scaleX(.82)}
+.landing-card:focus-visible .sample-aa{transform:translateY(-5px) rotate(-4deg)}
+.landing-card:focus-visible .color-strip i:nth-child(1){transform:translate(-6px,-2px) rotate(-10deg)}
+.landing-card:focus-visible .color-strip i:nth-child(2){transform:translate(-2px,-7px) rotate(-4deg)}
+.landing-card:focus-visible .color-strip i:nth-child(3){transform:translate(2px,-5px) rotate(4deg)}
+.landing-card:focus-visible .color-strip i:nth-child(4){transform:translate(6px,-1px) rotate(10deg)}
+.landing-card:focus-visible .mini-input{transform:translateY(-5px);border-color:var(--focus)}
+.landing-card:focus-visible .mini-button{transform:scale(1.06);box-shadow:0 6px 18px var(--accent-soft)}
+.landing-card:focus-visible .mini-icon{transform:translateX(3px)}
+.landing-card:focus-visible .mini-chip{transform:translateY(5px)}
+@media(hover:hover) and (pointer:fine){
+ .landing-card:hover{box-shadow:0 14px 36px color-mix(in srgb,var(--ink) 9%,transparent)}
+ .landing-card:hover::before{opacity:1}
+ .landing-card:hover::after{opacity:1;transform:none}
+ .landing-card:hover .landing-visual{transform:translate(var(--kit-art-x,0px),var(--kit-art-y,0px))}
+ .landing-card:hover .visual-doc{transform:translate(-5px,-4px) rotate(-5deg)}
+ .landing-card:hover .motion-doc-back{transform:translate(17px,3px) rotate(12deg)}
+ .landing-card:hover .visual-doc span{background:var(--accent);transform:scaleX(.82)}
+ .landing-card:hover .visual-doc span:nth-last-child(2){transform:scaleX(1.08)}
+ .landing-card:hover .sample-aa{transform:translateY(-5px) rotate(-4deg)}
+ .landing-card:hover .color-strip i:nth-child(1){transform:translate(-6px,-2px) rotate(-10deg)}
+ .landing-card:hover .color-strip i:nth-child(2){transform:translate(-2px,-7px) rotate(-4deg)}
+ .landing-card:hover .color-strip i:nth-child(3){transform:translate(2px,-5px) rotate(4deg)}
+ .landing-card:hover .color-strip i:nth-child(4){transform:translate(6px,-1px) rotate(10deg)}
+ .landing-card:hover .mini-input{transform:translateY(-5px);border-color:var(--focus)}
+ .landing-card:hover .mini-button{transform:scale(1.06);box-shadow:0 6px 18px var(--accent-soft)}
+ .landing-card:hover .mini-icon{transform:translateX(3px)}
+ .landing-card:hover .mini-chip{transform:translateY(5px)}
+ .resource-card,.wide-resource{transition:background-color var(--motion-medium),border-color var(--motion-fast),transform var(--motion-medium) var(--motion-ease)}
+ .resource-card:hover,.wide-resource:hover{transform:translateY(-3px)}
+ .resource-action,.wide-resource .resource-icon{transition:transform var(--motion-medium) var(--motion-ease)}
+ .resource-card:hover .resource-action,.wide-resource:hover .resource-icon{transform:translateX(4px)}
+ .ds-foundations .fd-icon-card{transition:background-color var(--motion-fast),border-color var(--motion-fast)}
+ .ds-foundations .fd-icon-card img{transition:transform var(--motion-medium) var(--motion-spring)}
+ .ds-foundations .fd-icon-card:hover img{transform:translateY(-3px) scale(1.08)}
+}
+.fg-multi-list:not([hidden]){transform-origin:top center}
+:root:not([data-theme=dark]) .motion-doc-back{border-color:var(--figma-color-blue-100)}
+/* Restore the no-motion preference even if animation is enabled by script. */
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+ .landing-card,.landing-card:focus-visible .landing-visual,.landing-card:focus-visible .visual-doc,.landing-card:focus-visible .motion-doc-back,
+ .landing-card:focus-visible .visual-doc span,.landing-card:focus-visible .sample-aa,.landing-card:focus-visible .color-strip i:nth-child(n),
+ .landing-card:focus-visible .mini-input,.landing-card:focus-visible .mini-button,.landing-card:focus-visible .mini-chip,.landing-card:focus-visible .mini-icon,
+ .resource-card:hover,.wide-resource:hover,.ds-foundations .fd-icon-card:hover img,.landing-card:hover .landing-visual,.landing-card:hover .visual-doc,
+ .landing-card:hover .motion-doc-back,.landing-card:hover .visual-doc span,.landing-card:hover .sample-aa,.landing-card:hover .color-strip i:nth-child(n),
+ .landing-card:hover .mini-input,.landing-card:hover .mini-button,.landing-card:hover .mini-chip,.landing-card:hover .mini-icon{transform:none!important}
+ .motion-doc-back{transform:translate(11px,2px) rotate(8deg)}
+ :where(.ds-action,.icon-btn,.reset,.copy-code,.fd-button,.fg-number button,.fg-multi-open,.fg-action-button,.fg-button[data-live]):active:not(:disabled),.fg-option:active span{transform:none!important}
+}
